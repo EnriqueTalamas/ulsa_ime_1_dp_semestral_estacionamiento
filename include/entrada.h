@@ -102,4 +102,6 @@ TipoVehiculo* tipo = buscarTipo(est, nombreTipo);
                   << tipo->nombre << "." << std::endl;
         return nullptr;
     }
+
+
    
