@@ -77,4 +77,9 @@ Cajon* registrarEntrada(Estacionamiento& est)
     
     Cajon* registrarEntrada(Estacionamiento& est)
 {
-    std::string nombreTipo;
+    std::string nombreTipo; 
+    std::cout << "Tipo de vehiculo: ";
+    std::cin >> nombreTipo;
+
+    TipoVehiculo* tipo = buscarTipo(est, nombreTipo);
+
