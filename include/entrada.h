@@ -74,14 +74,7 @@ Cajon* registrarEntrada(Estacionamiento& est)
 
     std::cout << "Tipo de vehiculo: ";
     std::cin >> nombreTipo;
-    
-    Cajon* registrarEntrada(Estacionamiento& est)
-{
-    std::string nombreTipo; 
-    std::cout << "Tipo de vehiculo: ";
-    std::cin >> nombreTipo;
 
-    TipoVehiculo* tipo = buscarTipo(est, nombreTipo);
 
      if (tipo == nullptr)
     {
@@ -100,4 +93,4 @@ Cajon* registrarEntrada(Estacionamiento& est)
             break;
         }
     }
-    
+   
