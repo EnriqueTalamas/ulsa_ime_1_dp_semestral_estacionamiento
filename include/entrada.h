@@ -67,3 +67,14 @@ Cajon *buscarPrimerCajonLibre(Estacionamiento &est, int fila)
     }
     return nullptr;
 }
+
+Cajon* registrarEntrada(Estacionamiento& est)
+{
+    std::string nombreTipo;
+
+    std::cout << "Tipo de vehiculo: ";
+    std::cin >> nombreTipo;
+    
+    Cajon* registrarEntrada(Estacionamiento& est)
+{
+    std::string nombreTipo;
