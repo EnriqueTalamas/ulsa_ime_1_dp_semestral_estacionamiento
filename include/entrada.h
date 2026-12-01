@@ -94,4 +94,12 @@ TipoVehiculo* tipo = buscarTipo(est, nombreTipo);
             break;
         }
     }
+      Cajon* cajon = buscarPrimerCajonLibre(est, fila);
+
+    if (cajon == nullptr)
+    {
+        std::cout << "No hay cajones disponibles para "
+                  << tipo->nombre << "." << std::endl;
+        return nullptr;
+    }
    
