@@ -20,12 +20,27 @@
 #include "salida.h"
 #include "mapa.h"
 #include "caracteristica.h"
+using namespace std;
 
 int main() {
+
+
+    cout << "1. Registrar entrada" << endl;
+    cout << "2. Registrar salida" << endl;
+    cout << "3. Mostrar mapa" << endl;
+    cout << "4. salir" << endl;
+
+   
+
     // Todos los datos del programa viven en esta variable.
     // Se pasa por referencia a cada modulo. No usen variables globales.
     Estacionamiento est;
 
+
+
+ 
+
+    
     // TODO: llenen el catalogo con la funcion del modulo 1.
 
     // CONEXION 0, al iniciar, antes del menu (equipo 1, validar el
@@ -40,7 +55,7 @@ int main() {
     //   2. Registrar salida
     //   3. Mostrar mapa
     //   4. Salir
-    //
+  
     // PISTA: ¿que funcion de utilerias.h usan para leer la opcion?
     // PISTA: ¿que estructura de control conviene para elegir entre varias
     //        opciones: varios if o un switch?
