@@ -23,20 +23,28 @@
 using namespace std;
 
 int main() {
-
-
-    cout << "1. Registrar entrada" << endl;
-    cout << "2. Registrar salida" << endl;
-    cout << "3. Mostrar mapa" << endl;
-    cout << "4. salir" << endl;
-
-   
-
-    // Todos los datos del programa viven en esta variable.
+ // Todos los datos del programa viven en esta variable.
     // Se pasa por referencia a cada modulo. No usen variables globales.
     Estacionamiento est;
 
-
+    while (true)
+    {
+    std::cout << "1. Registrar entrada" << endl;
+    std::cout << "2. Registrar salida" << endl;
+    std::cout << "3. Mostrar mapa" << endl;
+    cout << "4. salir" << endl;
+ 
+    int opcion = leerEntero("Selecciona una opcion:");
+        std::cout << "Valor leido: " << opcion << std::endl;
+        if (opcion < 5 || opcion > 0)
+        {
+            std::cout << "Numero no valido\n";
+        }
+ 
+ switch (opcion)
+        {
+        case 1:
+        {  
 
  
 
