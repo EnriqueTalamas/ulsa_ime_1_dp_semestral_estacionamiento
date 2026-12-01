@@ -2,7 +2,7 @@
 
 // =====================================================
 // MODULO 2: REGISTRO DE ENTRADA
-// Responsable: [nombre y matricula]
+// Responsable: [Enrique Talamas Ortiz, 26084]
 //
 // Que hace:
 //   - Pide el tipo de vehiculo y lo valida con el catalogo (modulo 1).
@@ -55,3 +55,6 @@
 //     }
 //
 // ---------- Escribe aqui tus funciones ----------
+Cajon* buscarPrimerCajonLibre(Estacionamiento& est, int fila)
+{
+    int capacidad = est.tipos[fila].capacidad;
