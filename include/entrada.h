@@ -55,6 +55,15 @@
 //     }
 //
 // ---------- Escribe aqui tus funciones ----------
-Cajon* buscarPrimerCajonLibre(Estacionamiento& est, int fila)
+Cajon *buscarPrimerCajonLibre(Estacionamiento &est, int fila)
 {
     int capacidad = est.tipos[fila].capacidad;
+    for (int col = 0; col < capacidad; col++)
+    {
+        if (!est.cajones[fila][col].ocupado)
+        {
+            return &est.cajones[fila][col];
+        }
+    }
+    return nullptr;
+}
