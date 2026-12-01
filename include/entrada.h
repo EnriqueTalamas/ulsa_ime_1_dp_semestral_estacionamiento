@@ -83,3 +83,13 @@ Cajon* registrarEntrada(Estacionamiento& est)
 
     TipoVehiculo* tipo = buscarTipo(est, nombreTipo);
 
+     if (tipo == nullptr)
+    {
+        std::cout << "Tipo de vehiculo no valido." << std::endl;
+        mostrarTiposValidos(est);
+        return nullptr;
+    }
+
+    int fila = -1;
+
+    
