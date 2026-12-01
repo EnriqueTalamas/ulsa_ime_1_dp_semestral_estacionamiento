@@ -92,4 +92,12 @@ Cajon* registrarEntrada(Estacionamiento& est)
 
     int fila = -1;
 
+     for (int i = 0; i < NUM_TIPOS; i++)
+    {
+        if (&est.tipos[i] == tipo)
+        {
+            fila = i;
+            break;
+        }
+    }
     
