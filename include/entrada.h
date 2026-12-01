@@ -102,6 +102,11 @@ TipoVehiculo* tipo = buscarTipo(est, nombreTipo);
                   << tipo->nombre << "." << std::endl;
         return nullptr;
     }
+  cajon->ocupado = true;
 
+    std::cout << "Entrada registrada correctamente." << std::endl;
+
+    return cajon;
+}
 
    
