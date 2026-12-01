@@ -26,7 +26,7 @@ const int NUM_TIPOS = 3;
 // Cantidad maxima de cajones que puede tener una zona.
 // Es la cantidad de columnas de la matriz de cajones.
 // Ninguna capacidad del catalogo puede ser mayor que este valor.
-const int MAX_CAJONES = 3;
+const int MAX_CAJONES = 4;
 
 // ---------- Registros (equipo) ----------
 
@@ -67,9 +67,9 @@ struct Estacionamiento {
 //        archivo tendrian que cambiar? Si tuvieran que cambiar algo en
 //        un modulo, el programa no esta bien generalizado.
 const TipoVehiculo CATALOGO_INICIAL[NUM_TIPOS] = {
-    {"SUV", 2},
-    {"SEDAN", 2},
-    {"COMPACTO", 3}
+    {"SUV", 3},
+    {"SEDAN", 3},
+    {"COMPACTO", 4}
 };
 
 // ---------- Funciones comunes (equipo) ----------
