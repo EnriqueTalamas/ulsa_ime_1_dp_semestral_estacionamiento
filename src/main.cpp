@@ -26,13 +26,14 @@ int main() {
  // Todos los datos del programa viven en esta variable.
     // Se pasa por referencia a cada modulo. No usen variables globales.
     Estacionamiento est;
-
-    while (true)
+std::cout <<"Simulador de Acceso a Estacionamiento" << std::endl;
+   
+while (true)
     {
-    std::cout << "1. Registrar entrada" << endl;
-    std::cout << "2. Registrar salida" << endl;
-    std::cout << "3. Mostrar mapa" << endl;
-    cout << "4. salir" << endl;
+    std::cout << "1. Registrar entrada" <<  std::endl;
+    std::cout << "2. Registrar salida" <<  std::endl;
+    std::cout << "3. Mostrar mapa" << std::endl;
+    cout << "4. salir" <<  std::endl;
  
     int opcion = leerEntero("Selecciona una opcion:");
         std::cout << "Valor leido: " << opcion << std::endl;
