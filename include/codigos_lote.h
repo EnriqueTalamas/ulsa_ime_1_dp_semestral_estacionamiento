@@ -22,6 +22,8 @@
 
 #include "utilerias.h"
 #include "estacionamiento.h"
+#include "catalogo.h"
+#include "entrada.h"
 
 // ---------- Antes de programar, responde en tu receta ----------
 //
@@ -51,3 +53,18 @@
 //     // Si no hay guion, find devuelve std::string::npos.
 //
 // ---------- Escribe aqui tus funciones ----------
+{if (columna < 0 || columna >= est.tipos[fila].capacidad)
+        return "";
+
+    // Obtener el nombre del tipo y el numero de cajon en donde esta el car
+    std::string codigo = est.tipos[fila].nombre + "-";
+    int numero = columna + 1;
+
+    // Agrega un cero a la izq si es menor que 10
+    if (numero < 10)
+        codigo += "0";
+
+    codigo += std::to_string(numero);
+
+    return codigo;
+}
