@@ -36,7 +36,7 @@ int main() {
  
     int opcion = leerEntero("Selecciona una opcion:");
         std::cout << "Valor leido: " << opcion << std::endl;
-        if (opcion < 5 || opcion > 0)
+        if (opcion < 1 || opcion > 4)
         {
             std::cout << "Numero no valido\n";
         }
@@ -45,8 +45,15 @@ int main() {
         {
         case 1:
         {  
+             {
+            Cajon* cajon = registrarEntrada(est);
 
- 
+            if (cajon != nullptr)
+            {
+                std::cout << "Entrada realizada ." << std::endl;
+            }
+        }
+    }
 
     
     // TODO: llenen el catalogo con la funcion del modulo 1.
@@ -107,7 +114,9 @@ int main() {
     // Paso 10: mostrar el mapa.
     // Paso 11: ejecutar los pasos de la caracteristica unica del equipo.
     // Paso 12: teclear una opcion de menu inexistente (rechazo) y salir.
-
+}
+    }
     (void)est;  // Borren esta linea cuando usen est en el menu.
     return 0;
-}
+
+    }
