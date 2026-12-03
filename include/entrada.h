@@ -84,7 +84,7 @@ TipoVehiculo* tipo = buscarTipo(est, nombreTipo);
         return nullptr;
     }
 
-    int fila = -1;
+   int fila = -1;
 
      for (int i = 0; i < NUM_TIPOS; i++)
     {
