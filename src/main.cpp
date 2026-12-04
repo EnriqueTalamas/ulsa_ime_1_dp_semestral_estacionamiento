@@ -26,6 +26,7 @@ int main() {
  // Todos los datos del programa viven en esta variable.
     // Se pasa por referencia a cada modulo. No usen variables globales.
     Estacionamiento est;
+    inicializarCatalogo(est);
 std::cout <<"Simulador de Acceso a Estacionamiento" << std::endl;
    
 while (true)
@@ -54,6 +55,7 @@ while (true)
                 std::cout << "Entrada realizada ." << std::endl;
             }
         }
+        break;
     }
 
     
@@ -115,6 +117,13 @@ while (true)
     // Paso 10: mostrar el mapa.
     // Paso 11: ejecutar los pasos de la caracteristica unica del equipo.
     // Paso 12: teclear una opcion de menu inexistente (rechazo) y salir.
+        case 4:
+        {  
+ return 0;
+ break;
+    }
+
+ 
 }
     }
     (void)est;  // Borren esta linea cuando usen est en el menu.
