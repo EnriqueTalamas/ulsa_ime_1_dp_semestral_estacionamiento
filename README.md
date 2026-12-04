@@ -4,15 +4,15 @@
 
 ## 1. Equipo
 
-**Número de equipo:** [Inserta aquí tu respuesta]  
-**Característica única:** [Inserta aquí tu respuesta]  
-**Tema académico:** [Inserta aquí tu respuesta]
+**Número de equipo:** [2]  
+**Característica única:** [Incrementar la capacidad]  
+**Tema académico:** [el uso de IA]
 
 ## 2. Integrantes
 
 | Módulo | Matrícula | Nombre | Usuario de GitHub | Tema |
 | --- | --- | --- | --- | --- |
-| 1 | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | Catálogo de tipos |
+| 1 | [26077] | [Matias Borrego] | [matiasborregoflores012] | Catálogo de tipos |
 | 2 | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | Registro de entrada |
 | 3 | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | Registro de salida |
 | 4 | [26079] | [Franco  Galindo] | [IFrancogalindo08] | Códigos de lote |
@@ -25,7 +25,10 @@
 
 Escriban las opciones del menú en el orden en que aparecen en el programa.
 
-[Inserta aquí tu respuesta]
+[ std::cout << "1. Registrar entrada" <<  std::endl;
+    std::cout << "2. Registrar salida" <<  std::endl;
+    std::cout << "3. Mostrar mapa" << std::endl;
+    cout << "4. salir" <<  std::endl;]
 
 ## 4. Cómo compilar y ejecutar
 
