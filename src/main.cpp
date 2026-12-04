@@ -20,12 +20,13 @@
 #include "salida.h"
 #include "mapa.h"
 #include "caracteristica.h"
-using namespace std;
+
 
 int main() {
  // Todos los datos del programa viven en esta variable.
     // Se pasa por referencia a cada modulo. No usen variables globales.
     Estacionamiento est;
+    inicializarCatalogo(est);
 std::cout <<"Simulador de Acceso a Estacionamiento" << std::endl;
    
 while (true)
