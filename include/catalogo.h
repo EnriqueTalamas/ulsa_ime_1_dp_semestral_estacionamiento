@@ -77,3 +77,4 @@ inline void mostrarTiposValidos(const Estacionamiento &est)
         std::cout << est.tipos[i].nombre << std::endl;
     }
 }
+

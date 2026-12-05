@@ -21,6 +21,18 @@
 #include "mapa.h"
 #include "caracteristica.h"
 
+    void mostrarMenu()
+{
+    std::cout << std::endl;
+
+    std::cout << "1. Registrar entrada" << std::endl;
+    std::cout << "2. Registrar salida" << std::endl;
+    std::cout << "3. Mostrar mapa" << std::endl;
+    std::cout << "4. Salir" << std::endl;
+
+    std::cout << std::endl;
+}
+
 int main()
 {
     // Todos los datos del programa viven en esta variable.
@@ -32,14 +44,8 @@ int main()
 
     while (true)
     {
-        std::cout << std::endl;
 
-        std::cout << "1. Registrar entrada" << std::endl;
-        std::cout << "2. Registrar salida" << std::endl;
-        std::cout << "3. Mostrar mapa" << std::endl;
-        cout << "4. salir" << std::endl;
-
-        std::cout << std::endl;
+        mostrarMenu();
 
         int opcion = leerEntero("Selecciona una opcion:");
         std::cout << "Valor leido: " << opcion << std::endl;

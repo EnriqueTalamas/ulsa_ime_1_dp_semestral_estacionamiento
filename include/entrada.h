@@ -99,7 +99,7 @@ Cajon *registrarEntrada(Estacionamiento &est)
 
     if (cajon == nullptr)
     {
-        std::cout << "No hay cajones disponibles paraz"
+        std::cout << "No hay cajones disponibles para "
                   << tipo->nombre << "." << std::endl;
         return nullptr;
     }
