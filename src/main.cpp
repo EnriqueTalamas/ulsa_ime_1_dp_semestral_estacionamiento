@@ -123,38 +123,7 @@ int main()
             // Paso 12: teclear una opcion de menu inexistente (rechazo) y salir.
         case 3:
         {
-            inicializarCatalogo(est);
-
-            string codigo;
-
-            cout << "===== MODULO 4: CODIGOS DE LOTE =====" << endl;
-            cout << "Ingresa el codigo del lote (Ejemplo SUV-01): ";
-            cin >> codigo;
-
-            // Buscar el cajon con el codigo
-            Cajon *cajon = obtenerCajonPorCodigo(est, codigo);
-
-            if (cajon == nullptr)
-            {
-                cout << "El codigo no es valido o no existe." << endl;
-            }
-            else
-            {
-                cout << "Codigo encontrado correctamente." << endl;
-
-                if (cajon->ocupado == true)
-                {
-                    cout << "El cajon esta ocupado." << endl;
-                }
-                else
-                {
-                    cout << "El cajon esta libre." << endl;
-                }
-            }
-
-            break;
-        }
-
+          
         case 4:
         {
             return 0;
