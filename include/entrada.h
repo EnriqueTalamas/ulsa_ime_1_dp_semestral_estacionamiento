@@ -24,6 +24,7 @@
 #include "catalogo.h"
 #include "codigos_lote.h"
 
+std::string codigolote(Estacionamiento &est, int fila, int columna);
 // ---------- Antes de programar, responde en tu receta ----------
 //
 // 1. Con el tipo encontrado, ¿como sabes en que fila de la matriz buscar?
@@ -110,9 +111,8 @@ Cajon *registrarEntrada(Estacionamiento &est)
     std::cout << std::endl;
     std::cout << "Tipo: " << tipo->nombre << std::endl;
     std::cout << "Codigo del lote: "
-              << tipo->nombre << "-" ;
-    
-              std::string codigolote(Estacionamiento &est, int fila, int columna);
+              << codigolote(est, fila, columna)
+          << std::endl;
     
               std::cout << std::endl;
 
