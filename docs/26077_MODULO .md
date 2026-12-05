@@ -116,7 +116,7 @@ FIN
 
 **De todo lo que aprendiste en el semestre, ¿qué crees que te va a servir más en tu carrera y por qué?**
 
-[En este proyecto aprendí que es importante intentar resolver los problemas por mi cuenta antes de buscar una solución directa. Muchas veces, cuando el programa no compilaba o aparecía un error que no entendía, mi primera reacción era buscar ayuda. Sin embargo, descubrí que dedicar tiempo a analizar el error, revisar mi código y probar posibles soluciones me ayudó a comprender mejor cómo funciona el programa. También aprendí que la inteligencia artificial puede ser una herramienta útil, pero lo ideal es utilizarla para obtener orientación, pistas o explicaciones que me ayuden a llegar a la solución por mí mismo, en lugar de depender de que resuelva todo el problema.]
+[En este semestre aprendí que es importante intentar resolver los problemas por mi cuenta antes de buscar una solución directa. Muchas veces, cuando el programa no compilaba o aparecía un error que no entendía, mi primera reacción era buscar ayuda. Sin embargo, descubrí que dedicar tiempo a analizar el error, revisar mi código y probar posibles soluciones me ayudó a comprender mejor cómo funciona el programa. También aprendí que la inteligencia artificial puede ser una herramienta útil, pero lo ideal es utilizarla para obtener orientación, pistas o explicaciones que me ayuden a llegar a la solución por mí mismo, en lugar de depender de que resuelva todo el problema.]
 
 **¿Qué cambiarías de tu forma de trabajar para el siguiente semestre?**
 
