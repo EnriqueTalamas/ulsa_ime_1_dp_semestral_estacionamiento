@@ -104,7 +104,7 @@ Enlace a la documentación de cada integrante.
 
 | Módulo | Documentación |
 | --- | --- |
-| 1 | [https://github.com/EnriqueTalamas/ulsa_ime_1_dp_semestral_estacionamiento/blob/main/docs/26077_MODULO%20.md] |
+| 1 | [DOC_MODULO.26077](https://github.com/EnriqueTalamas/ulsa_ime_1_dp_semestral_estacionamiento/blob/main/docs/26077_MODULO%20.md)|
 | 2 | [Inserta aquí tu respuesta] |
 | 3 | [Inserta aquí tu respuesta] |
 | 4 | [Inserta aquí tu respuesta] |
