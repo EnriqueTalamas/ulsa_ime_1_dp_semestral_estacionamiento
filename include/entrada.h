@@ -73,7 +73,7 @@ Cajon* registrarEntrada(Estacionamiento& est)
     std::string nombreTipo;
 
     std::cout << "Tipo de vehiculo: ";
-    std::cin >> nombreTipo;
+    std::getline(std::cin >> std::ws, nombreTipo);
 
 TipoVehiculo* tipo = buscarTipo(est, nombreTipo);
 
