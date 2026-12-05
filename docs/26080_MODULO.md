@@ -65,7 +65,7 @@ FIN]
 
 **¿Probaste tu receta a mano con los datos del escenario? ¿Qué corregiste?**
 
-[Inserta aquí tu respuesta]
+[Sí, probé la receta a mano utilizando diferentes códigos de lote para comprobar las salidas correctas y los posibles errores. Revisé que primero se valide la existencia del cajón y después su estado de ocupación, evitando liberar un cajón que ya está libre. También comprobé que se acepten códigos escritos en minúsculas y mayúsculas.]
 
 ## 5. Reflexión del semestre
 
