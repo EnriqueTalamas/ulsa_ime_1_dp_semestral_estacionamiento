@@ -68,25 +68,25 @@ Cajon *buscarPrimerCajonLibre(Estacionamiento &est, int fila)
     return nullptr;
 }
 
-Cajon* registrarEntrada(Estacionamiento& est)
+Cajon *registrarEntrada(Estacionamiento &est)
 {
     std::string nombreTipo;
 
     std::cout << "Tipo de vehiculo: ";
     std::getline(std::cin >> std::ws, nombreTipo);
 
-TipoVehiculo* tipo = buscarTipo(est, nombreTipo);
+    TipoVehiculo *tipo = buscarTipo(est, nombreTipo);
 
-     if (tipo == nullptr)
+    if (tipo == nullptr)
     {
         std::cout << "Tipo de vehiculo no valido." << std::endl;
         mostrarTiposValidos(est);
         return nullptr;
     }
 
-   int fila = -1;
+    int fila = -1;
 
-     for (int i = 0; i < NUM_TIPOS; i++)
+    for (int i = 0; i < NUM_TIPOS; i++)
     {
         if (&est.tipos[i] == tipo)
         {
@@ -94,7 +94,7 @@ TipoVehiculo* tipo = buscarTipo(est, nombreTipo);
             break;
         }
     }
-      Cajon* cajon = buscarPrimerCajonLibre(est, fila);
+    Cajon *cajon = buscarPrimerCajonLibre(est, fila);
 
     if (cajon == nullptr)
     {
@@ -102,19 +102,18 @@ TipoVehiculo* tipo = buscarTipo(est, nombreTipo);
                   << tipo->nombre << "." << std::endl;
         return nullptr;
     }
-  cajon->ocupado = true;
+    cajon->ocupado = true;
+
+    int columna = static_cast<int>(cajon - &est.cajones[fila][0]);
+
+    std::cout << "Entrada registrada correctamente." << std::endl;
+    std::cout << std::endl;
+    std::cout << "Tipo: " << tipo->nombre << std::endl;
+    std::cout << "Codigo del lote: "
+              << tipo->nombre << "-" 
+    std::string codigolote(est, fila, columna);
     
-  int numeroCajon = (cajon - &est.cajones[fila][0]) + 1;
-   
-     std::cout << "Entrada registrada correctamente." << std::endl;
-     std::cout << "Tipo: " << tipo->nombre << std::endl;
-     std::cout << "Codigo del lote: "
-          << tipo->nombre << "-"
-          << (numeroCajon < 10 ? "0" : "")
-          << numeroCajon
-          << std::endl;
+              std::cout << std::endl;
 
     return cajon;
 }
-
-   

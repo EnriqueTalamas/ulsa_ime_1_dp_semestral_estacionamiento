@@ -21,164 +21,147 @@
 #include "mapa.h"
 #include "caracteristica.h"
 
-
-int main() {
- // Todos los datos del programa viven en esta variable.
+int main()
+{
+    // Todos los datos del programa viven en esta variable.
     // Se pasa por referencia a cada modulo. No usen variables globales.
     Estacionamiento est;
     inicializarCatalogo(est);
-std::cout <<"Simulador de Acceso a Estacionamiento" << std::endl;
-   
-while (true)
+    std::cout << std::endl;
+    std::cout << "---Simulador de Acceso a Estacionamiento---" << std::endl;
+
+    while (true)
     {
         std::cout << std::endl;
-        
-    std::cout << "1. Registrar entrada" <<  std::endl;
-    std::cout << "2. Registrar salida" <<  std::endl;
-    std::cout << "3. Mostrar mapa" << std::endl;
-    cout << "4. salir" <<  std::endl;
-    
-   std::cout << std::endl;
- 
-    int opcion = leerEntero("Selecciona una opcion:");
+
+        std::cout << "1. Registrar entrada" << std::endl;
+        std::cout << "2. Registrar salida" << std::endl;
+        std::cout << "3. Mostrar mapa" << std::endl;
+        cout << "4. salir" << std::endl;
+
+        std::cout << std::endl;
+
+        int opcion = leerEntero("Selecciona una opcion:");
         std::cout << "Valor leido: " << opcion << std::endl;
         if (opcion < 1 || opcion > 4)
         {
             std::cout << "Numero no valido\n";
         }
- 
- switch (opcion)
+
+        switch (opcion)
         {
         case 1:
-        {  
-             {
-            Cajon* cajon = registrarEntrada(est);
-
-            if (cajon != nullptr)
+        {
             {
-                std::cout << "Entrada realizada ." << std::endl;
+                Cajon *cajon = registrarEntrada(est);
+
+                if (cajon != nullptr)
+                {
+                    std::cout << "Entrada realizada ." << std::endl;
+                }
             }
+            break;
         }
-        break;
-    }
 
-    
-    // TODO: llenen el catalogo con la funcion del modulo 1.
+            // TODO: llenen el catalogo con la funcion del modulo 1.
 
-    // CONEXION 0, al iniciar, antes del menu (equipo 1, validar el
-    //             catalogo). Si el catalogo no es valido, el programa
-    //             termina sin mostrar el menu.
+            // CONEXION 0, al iniciar, antes del menu (equipo 1, validar el
+            //             catalogo). Si el catalogo no es valido, el programa
+            //             termina sin mostrar el menu.
 
-    // TODO: menu que se repite hasta elegir "Salir".
-    //       Una opcion que no existe se rechaza con un mensaje.
-    //
-    // Menu base:
-    //   1. Registrar entrada
-    //   2. Registrar salida
-    //   3. Mostrar mapa
-    //   4. Salir
-  
-    // PISTA: ¿que funcion de utilerias.h usan para leer la opcion?
-    // PISTA: ¿que estructura de control conviene para elegir entre varias
-    //        opciones: varios if o un switch?
+            // TODO: menu que se repite hasta elegir "Salir".
+            //       Una opcion que no existe se rechaza con un mensaje.
+            //
+            // Menu base:
+            //   1. Registrar entrada
+            //   2. Registrar salida
+            //   3. Mostrar mapa
+            //   4. Salir
 
-    // ---------- Puntos de conexion de la caracteristica unica ----------
-    //
-    // Los modulos 1 a 5 no saben nada de la caracteristica unica. Se
-    // conecta aqui, en main.cpp, en estos puntos:
-    //
-    // CONEXION 1, despues de registrar una entrada (equipos 2 y 3):
-    //
-    //     Cajon* cajon = /* funcion de entrada del modulo 2 */;
-    //     if (cajon != nullptr) {
-    //         // llamar aqui a la caracteristica unica
-    //     }
-    //
-    // CONEXION 2, despues de registrar una salida (equipos 3 y 4):
-    //     igual que la conexion 1, con la funcion de salida del modulo 3.
-    //
-    // CONEXION 3, antes de terminar el programa (equipos 2, 3 y 4,
-    //             resumenes).
-    //
-    // CONEXION 4, una opcion nueva del menu (equipo 5, reporte).
-    //
+            // PISTA: ¿que funcion de utilerias.h usan para leer la opcion?
+            // PISTA: ¿que estructura de control conviene para elegir entre varias
+            //        opciones: varios if o un switch?
 
-    // ---------- Escenario obligatorio (seccion 2.4) ----------
-    //
-    // El menu debe permitir ejecutar estos pasos, en este orden:
-    //
-    // Paso 1: mostrar el mapa con el estacionamiento vacio.
-    // Paso 2: intentar registrar un tipo que no existe (rechazo).
-    // Paso 3: registrar dos SUV y uno mas (rechazo por zona llena).
-    //         Equipo 2: tres SUV y uno mas.
-    // Paso 4: registrar un SEDAN y un COMPACTO.
-    // Paso 5: mostrar el mapa.
-    // Paso 6: registrar la salida de suv-01, en minusculas.
-    // Paso 7: intentar sacar de nuevo SUV-01 (rechazo por lote libre).
-    // Paso 8: intentar sacar SUV-09 (rechazo por lote inexistente) y
-    //         SUV01 (rechazo por formato).
-    // Paso 9: registrar un SUV nuevo: ocupa de nuevo SUV-01.
-    // Paso 10: mostrar el mapa.
-    // Paso 11: ejecutar los pasos de la caracteristica unica del equipo.
-    // Paso 12: teclear una opcion de menu inexistente (rechazo) y salir.
- case 3:
- {
-    inicializarCatalogo(est);
+            // ---------- Puntos de conexion de la caracteristica unica ----------
+            //
+            // Los modulos 1 a 5 no saben nada de la caracteristica unica. Se
+            // conecta aqui, en main.cpp, en estos puntos:
+            //
+            // CONEXION 1, despues de registrar una entrada (equipos 2 y 3):
+            //
+            //     Cajon* cajon = /* funcion de entrada del modulo 2 */;
+            //     if (cajon != nullptr) {
+            //         // llamar aqui a la caracteristica unica
+            //     }
+            //
+            // CONEXION 2, despues de registrar una salida (equipos 3 y 4):
+            //     igual que la conexion 1, con la funcion de salida del modulo 3.
+            //
+            // CONEXION 3, antes de terminar el programa (equipos 2, 3 y 4,
+            //             resumenes).
+            //
+            // CONEXION 4, una opcion nueva del menu (equipo 5, reporte).
+            //
 
-    string codigo;
-
-    cout << "===== MODULO 4: CODIGOS DE LOTE =====" << endl;
-     cout << "Ingresa el codigo del lote (Ejemplo SUV-01): ";
-    cin >> codigo;
-
-    // Buscar el cajon con el codigo
-    Cajon* cajon = obtenerCajonPorCodigo(est, codigo);
-
-    if (cajon == nullptr)
-    {
-        cout << "El codigo no es valido o no existe." << endl;
-    }
-    else
-    {
-        cout << "Codigo encontrado correctamente." << endl;
-
-        if (cajon->ocupado == true)
+            // ---------- Escenario obligatorio (seccion 2.4) ----------
+            //
+            // El menu debe permitir ejecutar estos pasos, en este orden:
+            //
+            // Paso 1: mostrar el mapa con el estacionamiento vacio.
+            // Paso 2: intentar registrar un tipo que no existe (rechazo).
+            // Paso 3: registrar dos SUV y uno mas (rechazo por zona llena).
+            //         Equipo 2: tres SUV y uno mas.
+            // Paso 4: registrar un SEDAN y un COMPACTO.
+            // Paso 5: mostrar el mapa.
+            // Paso 6: registrar la salida de suv-01, en minusculas.
+            // Paso 7: intentar sacar de nuevo SUV-01 (rechazo por lote libre).
+            // Paso 8: intentar sacar SUV-09 (rechazo por lote inexistente) y
+            //         SUV01 (rechazo por formato).
+            // Paso 9: registrar un SUV nuevo: ocupa de nuevo SUV-01.
+            // Paso 10: mostrar el mapa.
+            // Paso 11: ejecutar los pasos de la caracteristica unica del equipo.
+            // Paso 12: teclear una opcion de menu inexistente (rechazo) y salir.
+        case 3:
         {
-            cout << "El cajon esta ocupado." << endl;
+            inicializarCatalogo(est);
+
+            string codigo;
+
+            cout << "===== MODULO 4: CODIGOS DE LOTE =====" << endl;
+            cout << "Ingresa el codigo del lote (Ejemplo SUV-01): ";
+            cin >> codigo;
+
+            // Buscar el cajon con el codigo
+            Cajon *cajon = obtenerCajonPorCodigo(est, codigo);
+
+            if (cajon == nullptr)
+            {
+                cout << "El codigo no es valido o no existe." << endl;
+            }
+            else
+            {
+                cout << "Codigo encontrado correctamente." << endl;
+
+                if (cajon->ocupado == true)
+                {
+                    cout << "El cajon esta ocupado." << endl;
+                }
+                else
+                {
+                    cout << "El cajon esta libre." << endl;
+                }
+            }
+
+            break;
         }
-        else
+
+        case 4:
         {
-            cout << "El cajon esta libre." << endl;
+            return 0;
+            break;
+        }
         }
     }
-
-    break;
-
-
- }
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-    case 4:
-        {  
- return 0;
- break;
-    }
-
- 
-}
-    }
-    (void)est;  // Borren esta linea cuando usen est en el menu.
+    (void)est; // Borren esta linea cuando usen est en el menu.
     return 0;
-
-    }
+}
