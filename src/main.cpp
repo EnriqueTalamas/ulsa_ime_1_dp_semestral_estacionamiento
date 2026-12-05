@@ -31,8 +31,19 @@
     std::cout << "4. Salir" << std::endl;
 
     std::cout << std::endl;
+    
 }
+ int leerOpcion()
+{
+    int opcion = leerEntero("Selecciona una opcion: ");
 
+    if (opcion < 1 || opcion > 4)
+    {
+        std::cout << "Numero no valido\n";
+    }
+
+    return opcion;
+}
 int main()
 {
     // Todos los datos del programa viven en esta variable.
@@ -46,13 +57,8 @@ int main()
     {
 
         mostrarMenu();
-
-        int opcion = leerEntero("Selecciona una opcion:");
-        std::cout << "Valor leido: " << opcion << std::endl;
-        if (opcion < 1 || opcion > 4)
-        {
-            std::cout << "Numero no valido\n";
-        }
+        
+        int opcion = leerOpcion();
 
         switch (opcion)
         {
