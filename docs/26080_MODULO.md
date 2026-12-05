@@ -79,4 +79,4 @@ FIN]
 
 **¿Qué cambiarías de tu forma de trabajar para el siguiente semestre?**
 
-[Inserta aquí tu respuesta]
+[Me gustaría organizar mejor mis tiempos, practicar más la programación por mi cuenta y comprender mejor los errores que aparecen al compilar. También utilizaría la inteligencia artificial como herramienta de consulta para resolver dudas y comprender los temas que se me dificulten.]
