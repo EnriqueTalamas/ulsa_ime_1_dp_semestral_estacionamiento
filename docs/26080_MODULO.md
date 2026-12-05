@@ -71,11 +71,11 @@ FIN]
 
 **¿Qué aprendiste en este proyecto?**
 
-[Inserta aquí tu respuesta]
+[Aprendí cómo se pueden utilizar los registros, las matrices y los apuntadores para organizar y modificar los datos de un programa. También comprendí la importancia de dividir un programa en módulos y trabajar en equipo para que todas las funciones se puedan conectar correctamente.]
 
 **De todo lo que aprendiste en el semestre, ¿qué crees que te va a servir más en tu carrera y por qué?**
 
-[Inserta aquí tu respuesta]
+[Considero que la lógica de programación y el uso de funciones me van a servir mucho en Ingeniería Mecatrónica, ya que podré aplicar estos conocimientos al programar robots, sensores, microcontroladores y sistemas automatizados.]
 
 **¿Qué cambiarías de tu forma de trabajar para el siguiente semestre?**
 
