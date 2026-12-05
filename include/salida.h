@@ -53,9 +53,10 @@ void liberarCajon(Cajon* cajon)
 
 Cajon* registrarSalida(Estacionamiento& est)
 {
-    // Solicitar codigo del lote.
+    std::string codigo = leerCadena("Ingrese el codigo del lote: ");
+    codigo = aMayusculas(codigo);
 
-    // Obtener el apuntador al cajon.
+    Cajon* cajon = obtenerCajonPorCodigo(est, codigo);
 
     // Validar que el cajon exista.
 
