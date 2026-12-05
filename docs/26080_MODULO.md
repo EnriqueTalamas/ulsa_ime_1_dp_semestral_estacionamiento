@@ -24,7 +24,19 @@ y llena tu copia. En equipos de cinco, el módulo 6 usa docs/modulo_6/modulo.md.
 
 ¿Qué recibe tu módulo (parámetros y datos del teclado) y qué produce (lo que imprime o devuelve)?
 
-[Inserta aquí tu respuesta]
+[Entradas:
+
+El estacionamiento recibido por referencia.
+
+El código del lote ingresado por el usuario.
+
+Salidas:
+
+Mensaje de confirmación cuando se registra correctamente una salida.
+
+Mensaje de rechazo cuando el código es incorrecto, el lote no existe o está libre.
+
+Un apuntador al cajón liberado o nullptr cuando no se puede registrar la salida.]
 
 ## 4. Receta
 
