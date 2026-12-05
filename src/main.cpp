@@ -31,12 +31,14 @@ std::cout <<"Simulador de Acceso a Estacionamiento" << std::endl;
    
 while (true)
     {
+        std::cout << std::endl;
+        
     std::cout << "1. Registrar entrada" <<  std::endl;
     std::cout << "2. Registrar salida" <<  std::endl;
     std::cout << "3. Mostrar mapa" << std::endl;
     cout << "4. salir" <<  std::endl;
     
-   
+   std::cout << std::endl;
  
     int opcion = leerEntero("Selecciona una opcion:");
         std::cout << "Valor leido: " << opcion << std::endl;
