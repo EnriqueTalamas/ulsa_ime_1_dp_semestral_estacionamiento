@@ -2,7 +2,7 @@
 
 // =====================================================
 // MODULO 3: REGISTRO DE SALIDA
-// Responsable: [nombre y matricula]
+// Responsable: Diego Alejandro Gonzalez Cisneros - [26080]
 //
 // Que hace:
 //   - Pide el codigo del lote.
@@ -46,3 +46,7 @@
 //        tipo era?
 //
 // ---------- Escribe aqui tus funciones ----------
+void liberarCajon(Cajon* cajon)
+{
+    cajon->ocupado = false;
+}
