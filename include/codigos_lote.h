@@ -2,7 +2,7 @@
 
 // =====================================================
 // MODULO 4: CODIGOS DE LOTE
-// Responsable: [nombre y matricula]
+// Responsable: [Franco Galindo]
 //
 // Que hace:
 //   - Arma el codigo de un lote a partir de su fila y su columna.
