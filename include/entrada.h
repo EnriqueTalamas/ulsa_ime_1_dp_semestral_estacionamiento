@@ -103,10 +103,16 @@ TipoVehiculo* tipo = buscarTipo(est, nombreTipo);
         return nullptr;
     }
   cajon->ocupado = true;
-     int numeroCajon = (cajon - &est.cajones[fila][0]) + 1;
+    
+  int numeroCajon = (cajon - &est.cajones[fila][0]) + 1;
    
      std::cout << "Entrada registrada correctamente." << std::endl;
      std::cout << "Tipo: " << tipo->nombre << std::endl;
+     std::cout << "Codigo del lote: "
+          << tipo->nombre << "-"
+          << (numeroCajon < 10 ? "0" : "")
+          << numeroCajon
+          << std::endl;
 
     return cajon;
 }
