@@ -115,7 +115,7 @@ Enlace a la documentación de cada integrante.
 
 ## 11. Exposición
 
-**Presentación del tema académico:** [Inserta aquí el enlace al archivo en la carpeta `demo/`]
+**Presentación del tema académico:** [Equipo 2 programas](https://github.com/EnriqueTalamas/ulsa_ime_1_dp_semestral_estacionamiento/blob/main/demo/Equipo%202%20programas.pptx)
 
 **¿Quién presenta cada parte?**
 
