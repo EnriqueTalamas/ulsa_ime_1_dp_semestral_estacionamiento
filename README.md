@@ -118,6 +118,7 @@ Enlace a la documentación de cada integrante.
 **Presentación del tema académico:** [Equipo 2 programas](https://github.com/EnriqueTalamas/ulsa_ime_1_dp_semestral_estacionamiento/blob/main/demo/Equipo%202%20programas.pptx)
 
 **plan B:** [Equipo 2 programas PDF](https://github.com/EnriqueTalamas/ulsa_ime_1_dp_semestral_estacionamiento/blob/main/demo/Equipo%202%20programas.pdf)
+
 **¿Quién presenta cada parte?**
 
 | Parte | Integrante |
