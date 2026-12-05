@@ -71,3 +71,31 @@ string codigolote(Estacionamiento &est, int fila, int columna){
     return codigo;
 
 }
+vvinline Cajon* obtenerCajonPorCodigo(Estacionamiento& est, std::string codigo)
+{
+    // Convertir el codigo a mayusculas
+    codigo = aMayusculas(codigo);
+
+    // Buscar el guion
+    std::size_t guion = codigo.find('-');
+
+    if (guion == std::string::npos)
+        return nullptr;
+
+    // Separar el tipo y el numero
+    std::string nombreTipo = codigo.substr(0, guion);
+    std::string numeroTexto = codigo.substr(guion + 1);
+
+    // Verificar que sean exactamente dos digitos
+    if (numeroTexto.length() != 2)
+        return nullptr;
+
+    if (!std::isdigit(static_cast<unsigned char>(numeroTexto[0])) ||
+        !std::isdigit(static_cast<unsigned char>(numeroTexto[1])))
+        return nullptr;
+
+    // Convertir el numero de texto a entero
+    int numero = std::stoi(numeroTexto);
+
+    // Buscar el tipo en el catalogo
+    TipoVehiculo* tipo = buscarTipo(est, nombreTipo);
