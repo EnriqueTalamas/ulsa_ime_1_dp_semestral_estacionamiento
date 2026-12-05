@@ -63,6 +63,12 @@ int main()
             break;
         }
 
+        case 2:
+        {
+            registrarSalida(est);
+            break;
+        }
+
             // TODO: llenen el catalogo con la funcion del modulo 1.
 
             // CONEXION 0, al iniciar, antes del menu (equipo 1, validar el
