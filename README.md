@@ -14,7 +14,7 @@
 | --- | --- | --- | --- | --- |
 | 1 | [26077] | [Matias Borrego] | [matiasborregoflores012] | Catálogo de tipos |
 | 2 | [26084] | [Enrique Talamas] | [EnriqueTalamas] | Registro de entrada |
-| 3 | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | Registro de salida |
+| 3 | [26080] | [Diego Gonzalez] | [DiegoAGC24] | Registro de salida |
 | 4 | [26079] | [Franco  Galindo] | [IFrancogalindo08] | Códigos de lote |
 | 5 | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | Mapa del estacionamiento |
 | 6 | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | Característica única |
