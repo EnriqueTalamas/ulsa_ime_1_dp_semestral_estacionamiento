@@ -59,10 +59,16 @@ Cajon* registrarSalida(Estacionamiento& est)
     Cajon* cajon = obtenerCajonPorCodigo(est, codigo);
 
     if (cajon == nullptr)
-{
+    {
     std::cout << "Codigo de lote invalido o inexistente.\n";
     return nullptr;
-}.
+    }
+
+    if (!cajon->ocupado)
+    {
+    std::cout << "El lote ya esta libre.\n";
+    return nullptr;
+    }
 
     liberarCajon(cajon);
 
