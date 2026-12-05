@@ -106,6 +106,7 @@ TipoVehiculo* tipo = buscarTipo(est, nombreTipo);
      int numeroCajon = (cajon - &est.cajones[fila][0]) + 1;
    
      std::cout << "Entrada registrada correctamente." << std::endl;
+     std::cout << "Tipo: " << tipo->nombre << std::endl;
 
     return cajon;
 }
