@@ -62,12 +62,12 @@ Cajon* registrarSalida(Estacionamiento& est)
 {
     std::cout << "Codigo de lote invalido o inexistente.\n";
     return nullptr;
-}
-    // Validar que este ocupado.
+}.
 
-    // Liberar el cajon.
+    liberarCajon(cajon);
 
-    // Mostrar la confirmacion.
+    std::cout << "Salida registrada.\n";
+    std::cout << "Lote liberado: " << codigo << "\n";
 
     // Regresar el apuntador.
 }
