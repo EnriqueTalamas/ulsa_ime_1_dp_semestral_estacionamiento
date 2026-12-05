@@ -71,7 +71,7 @@ string codigolote(Estacionamiento &est, int fila, int columna){
     return codigo;
 
 }
-vvinline Cajon* obtenerCajonPorCodigo(Estacionamiento& est, std::string codigo)
+inline Cajon* obtenerCajonPorCodigo(Estacionamiento& est, std::string codigo)
 {
  
     codigo = aMayusculas(codigo);
