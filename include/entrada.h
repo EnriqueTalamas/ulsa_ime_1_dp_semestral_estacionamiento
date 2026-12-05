@@ -98,13 +98,14 @@ TipoVehiculo* tipo = buscarTipo(est, nombreTipo);
 
     if (cajon == nullptr)
     {
-        std::cout << "No hay cajones disponibles para "
+        std::cout << "No hay cajones disponibles paraz"
                   << tipo->nombre << "." << std::endl;
         return nullptr;
     }
   cajon->ocupado = true;
-
-    std::cout << "Entrada registrada correctamente." << std::endl;
+     int numeroCajon = (cajon - &est.cajones[fila][0]) + 1;
+   
+     std::cout << "Entrada registrada correctamente." << std::endl;
 
     return cajon;
 }

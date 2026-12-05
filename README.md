@@ -13,7 +13,7 @@
 | Módulo | Matrícula | Nombre | Usuario de GitHub | Tema |
 | --- | --- | --- | --- | --- |
 | 1 | [26077] | [Matias Borrego] | [matiasborregoflores012] | Catálogo de tipos |
-| 2 | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | Registro de entrada |
+| 2 | [26084] | [Enrique Talamas] | [EnriqueTalamas] | Registro de entrada |
 | 3 | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | Registro de salida |
 | 4 | [26079] | [Franco  Galindo] | [IFrancogalindo08] | Códigos de lote |
 | 5 | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | Mapa del estacionamiento |
@@ -25,10 +25,10 @@
 
 Escriban las opciones del menú en el orden en que aparecen en el programa.
 
-[ std::cout << "1. Registrar entrada" <<  std::endl;
-    std::cout << "2. Registrar salida" <<  std::endl;
-    std::cout << "3. Mostrar mapa" << std::endl;
-    cout << "4. salir" <<  std::endl;]
+[   1. Registrar entrada" <<  std::endl;
+    2. Registrar salida" <<  std::endl;
+    3. Mostrar mapa" << std::endl;
+    4. salir" <<  std::endl;]
 
 ## 4. Cómo compilar y ejecutar
 
