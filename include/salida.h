@@ -69,5 +69,5 @@ Cajon* registrarSalida(Estacionamiento& est)
     std::cout << "Salida registrada.\n";
     std::cout << "Lote liberado: " << codigo << "\n";
 
-    // Regresar el apuntador.
+    return cajon;
 }
