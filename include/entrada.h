@@ -112,9 +112,7 @@ Cajon *registrarEntrada(Estacionamiento &est)
     std::cout << "Tipo: " << tipo->nombre << std::endl;
     std::cout << "Codigo del lote: "
               << codigolote(est, fila, columna)
-          << std::endl;
-    
-              std::cout << std::endl;
+              << std::endl;
 
     return cajon;
 }
