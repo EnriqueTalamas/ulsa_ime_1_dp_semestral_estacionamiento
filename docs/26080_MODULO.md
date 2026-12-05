@@ -8,16 +8,17 @@ y llena tu copia. En equipos de cinco, el módulo 6 usa docs/modulo_6/modulo.md.
 
 ## 1. Autor
 
-**Nombre:** [Inserta aquí tu respuesta]  
-**Matrícula:** [Inserta aquí tu respuesta]  
-**Módulo:** [Inserta aquí tu respuesta]  
-**Archivo de código:** [Inserta aquí tu respuesta]
+**Nombre:** [Diego Alejandro Gonzalez Cisneros]  
+**Matrícula:** [26080]  
+**Módulo:** [Registro de salida]  
+**Archivo de código:** [include/salida.h]
 
 ## 2. Propósito
 
+
 ¿Qué hace tu módulo y para qué le sirve a quien usa el programa?
 
-[Inserta aquí tu respuesta]
+[Mi módulo se encarga de registrar la salida de los vehículos del estacionamiento. El usuario ingresa el código del lote donde se encuentra su vehículo y el programa verifica que exista y que esté ocupado. Si los datos son correctos, se libera el cajón para que otro vehículo pueda utilizarlo.]
 
 ## 3. Entradas y salidas
 
