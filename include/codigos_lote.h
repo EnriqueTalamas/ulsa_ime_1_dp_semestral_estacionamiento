@@ -101,7 +101,7 @@ inline Cajon* obtenerCajonPorCodigo(Estacionamiento& est, std::string codigo)
     if (tipo == nullptr)
         return nullptr;
 
-    // Obtener la fila correspondiente al tipo
+    // Obtiene la fila correspondiente al tipo
     int fila = static_cast<int>(tipo - est.tipos);
 
  
