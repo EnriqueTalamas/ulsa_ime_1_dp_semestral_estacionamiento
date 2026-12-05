@@ -50,3 +50,20 @@ void liberarCajon(Cajon* cajon)
 {
     cajon->ocupado = false;
 }
+
+Cajon* registrarSalida(Estacionamiento& est)
+{
+    // Solicitar codigo del lote.
+
+    // Obtener el apuntador al cajon.
+
+    // Validar que el cajon exista.
+
+    // Validar que este ocupado.
+
+    // Liberar el cajon.
+
+    // Mostrar la confirmacion.
+
+    // Regresar el apuntador.
+}
