@@ -106,18 +106,18 @@ FIN
 
 **¿Probaste tu receta a mano con los datos del escenario? ¿Qué corregiste?**
 
-[Inserta aquí tu respuesta]
+[Sí. Al probar el módulo observé que los tipos válidos no se mostraban porque el catálogo no había sido inicializado. Corregí el problema agregando la llamada a inicializarCatalogo(est) antes del menú principal.]
 
 ## 5. Reflexión del semestre
 
 **¿Qué aprendiste en este proyecto?**
 
-[Inserta aquí tu respuesta]
+[aprendi a usar apuntadores, arreglos de registros, saber que es un arreglo global y de escribir codigo generalizado]
 
 **De todo lo que aprendiste en el semestre, ¿qué crees que te va a servir más en tu carrera y por qué?**
 
-[Inserta aquí tu respuesta]
+[En este proyecto aprendí que es importante intentar resolver los problemas por mi cuenta antes de buscar una solución directa. Muchas veces, cuando el programa no compilaba o aparecía un error que no entendía, mi primera reacción era buscar ayuda. Sin embargo, descubrí que dedicar tiempo a analizar el error, revisar mi código y probar posibles soluciones me ayudó a comprender mejor cómo funciona el programa. También aprendí que la inteligencia artificial puede ser una herramienta útil, pero lo ideal es utilizarla para obtener orientación, pistas o explicaciones que me ayuden a llegar a la solución por mí mismo, en lugar de depender de que resuelva todo el problema.]
 
 **¿Qué cambiarías de tu forma de trabajar para el siguiente semestre?**
 
-[Inserta aquí tu respuesta]
+[ser menos dependiente de la IA y empezar a hacer codigo sin necesidad de una ayuda]
