@@ -32,23 +32,24 @@ Escriban las opciones del menú en el orden en que aparecen en el programa.
 
 ## 4. Cómo compilar y ejecutar
 
-Desde la carpeta del proyecto:
+Desde la carpeta principal del proyecto, abrir una terminal y ejecutar el siguiente comando para compilar el programa:
 
-```
+```bash
 g++ -Wall -Wextra -std=c++17 -Iinclude src/main.cpp -o estacionamiento
 ```
 
-Para ejecutar en macOS:
+Para ejecutar el programa en macOS o Linux:
 
-```
+```bash
 ./estacionamiento
 ```
 
-Para ejecutar en Windows:
+Para ejecutar el programa en Windows:
 
-```
+```bash
 .\estacionamiento.exe
 ```
+
 
 ## 5. Tipos de datos abstractos (TDA)
 
