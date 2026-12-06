@@ -32,23 +32,24 @@ Escriban las opciones del menú en el orden en que aparecen en el programa.
 
 ## 4. Cómo compilar y ejecutar
 
-Desde la carpeta del proyecto:
+Desde la carpeta principal del proyecto, abrir una terminal y ejecutar el siguiente comando para compilar el programa:
 
-```
+```bash
 g++ -Wall -Wextra -std=c++17 -Iinclude src/main.cpp -o estacionamiento
 ```
 
-Para ejecutar en macOS:
+Para ejecutar el programa en macOS o Linux:
 
-```
+```bash
 ./estacionamiento
 ```
 
-Para ejecutar en Windows:
+Para ejecutar el programa en Windows:
 
-```
+```bash
 .\estacionamiento.exe
 ```
+
 
 ## 5. Tipos de datos abstractos (TDA)
 
@@ -69,20 +70,39 @@ Escriban las funciones que usan varios módulos (por ejemplo, las del módulo 4)
 
 **¿Qué hace su característica y cómo se usa en el programa?**
 
-[Inserta aquí tu respuesta]
+[La característica de aumento de espacio permite incrementar la capacidad del estacionamiento para un tipo de vehículo específico. Esto hace posible agregar más cajones disponibles cuando la capacidad actual resulta insuficiente, sin modificar la estructura general del programa.]
 
 **¿En qué archivos está su código y en qué punto de conexión de `main.cpp` se llama?**
 
-[Inserta aquí tu respuesta]
+[esta en estacionamiento.h y caracteristica.h y su conexión es mostrarResumenSaturacion(est);]
 
 **¿Qué cambió en el diseño para cumplir los requerimientos de su característica (registros, constantes, funciones)?** Los equipos 1 y 2 expliquen también qué líneas de `estacionamiento.h` cambiaron y por qué no tuvieron que tocar ningún módulo.
 
-[Inserta aquí tu respuesta]
+[En estacionamiento.h se actualizó la información relacionada con la capacidad de los tipos de vehículo, permitiendo que el sistema manejara una mayor cantidad de cajones disponibles. También se agregó la función encargada de aumentar la capacidad y actualizar los datos del estacionamiento.]
 
 **Pruebas de la característica.** El equipo 1 copia aquí la salida de sus dos pruebas con un catálogo inválido. Los demás equipos copian la salida de una corrida donde se vea su característica.
 
 ```
-[Inserta aquí tu respuesta]
+[Tipo: SUV
+Codigo del lote: SUV-03
+AVISO: la zona SUV se lleno.
+Entrada realizada .
+
+    Selecciona una opcion: 3
+--- MAPA DEL ESTACIONAMIENTO ---
+TIPO          1  2  3  4
+SUV           X  X  X  -
+SEDAN         .  .  .  -
+COMPACTO      .  .  .  .
+
+X: ocupado   .: libre   -: no existe
+
+--- RESUMEN DE SATURACION ---
+TIPO        VECES LLENA
+SUV                   1
+SEDAN                 0
+COMPACTO              0
+Se recomienda ampliar: SUV]
 ```
 
 ## 8. Corrida del escenario
@@ -284,7 +304,40 @@ PS C:\Users\Franc\OneDrive\Documentos\GitHub\ulsa_ime_1_dp_semestral_estacionami
 Receta en pseudocódigo del programa principal: el menú y cómo se conecta con cada módulo y con la característica única.
 
 ```
-[Inserta aquí tu respuesta]
+[INICIO
+- Crear la estructura Estacionamiento.
+- Inicializar el catálogo de tipos de vehículos.
+- Mostrar el título del programa.
+
+- Repetir mientras el usuario no elija salir:
+- Mostrar el menú.
+- Leer la opción seleccionada.
+
+*Si la opción es 1:
+- Registrar la entrada del vehículo.
+- Buscar un cajón disponible.
+- Marcar el cajón como ocupado.
+- Generar el código de lote.
+- Revisar la saturación de la zona.
+ - Mostrar mensaje de entrada realizada.
+
+* Si la opción es 2:
+- Solicitar el código de lote.
+- Validar el código.
+- Buscar el cajón correspondiente.
+- Registrar la salida.
+- Liberar el cajón.
+
+*Si la opción es 3:
+-Mostrar el mapa del estacionamiento.
+
+*Si la opción es 4:
+- Mostrar el resumen de saturación.
+- Finalizar el programa.
+- Si la opción no es válida:
+- Mostrar mensaje de error.
+FIN
+]
 ```
 
 ## 10. Documentación individual
@@ -294,7 +347,7 @@ Enlace a la documentación de cada integrante.
 | Módulo | Documentación |
 | --- | --- |
 | 1 | [DOC_MODULO.26077](https://github.com/EnriqueTalamas/ulsa_ime_1_dp_semestral_estacionamiento/blob/main/docs/26077_MODULO%20.md)|
-| 2 | [Inserta aquí tu respuesta] |
+| 2 | [DOC_MODULO.26084] |https://github.com/EnriqueTalamas/ulsa_ime_1_dp_semestral_estacionamiento/blob/main/docs/26084_MODULO.md|
 | 3 | [Inserta aquí tu respuesta] |
 | 4 | [C:\Users\Franc\OneDrive\Documentos\GitHub\ulsa_ime_1_dp_semestral_estacionamiento\include\codigos_lote.h] |
 | 5 | [Inserta aquí tu respuesta] |
