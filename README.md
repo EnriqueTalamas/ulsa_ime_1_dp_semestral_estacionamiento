@@ -16,7 +16,7 @@
 | 2 | [26084] | [Enrique Talamas] | [EnriqueTalamas] | Registro de entrada |
 | 3 | [26080] | [Diego Gonzalez] | [DiegoAGC24] | Registro de salida |
 | 4 | [26079] | [Franco  Galindo] | [IFrancogalindo08] | Códigos de lote |
-| 5 | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | Mapa del estacionamiento |
+| 5 | [26321] | [Ian silva] | [silvaian29] | Mapa del estacionamiento |
 | 6 | [26076] | [Erick Aguilar] | [Erick1867] | Característica única |
 
 > **Nota:** en los equipos de 5 integrantes, todos contribuyen al módulo 6. En esa fila escriban "Todo el equipo".
@@ -32,24 +32,23 @@ Escriban las opciones del menú en el orden en que aparecen en el programa.
 
 ## 4. Cómo compilar y ejecutar
 
-Desde la carpeta principal del proyecto, abrir una terminal y ejecutar el siguiente comando para compilar el programa:
+Desde la carpeta del proyecto:
 
-```bash
+```
 g++ -Wall -Wextra -std=c++17 -Iinclude src/main.cpp -o estacionamiento
 ```
 
-Para ejecutar el programa en macOS o Linux:
+Para ejecutar en macOS:
 
-```bash
+```
 ./estacionamiento
 ```
 
-Para ejecutar el programa en Windows:
+Para ejecutar en Windows:
 
-```bash
+```
 .\estacionamiento.exe
 ```
-
 
 ## 5. Tipos de datos abstractos (TDA)
 
@@ -70,39 +69,20 @@ Escriban las funciones que usan varios módulos (por ejemplo, las del módulo 4)
 
 **¿Qué hace su característica y cómo se usa en el programa?**
 
-[La característica de aumento de espacio permite incrementar la capacidad del estacionamiento para un tipo de vehículo específico. Esto hace posible agregar más cajones disponibles cuando la capacidad actual resulta insuficiente, sin modificar la estructura general del programa.]
+[Inserta aquí tu respuesta]
 
 **¿En qué archivos está su código y en qué punto de conexión de `main.cpp` se llama?**
 
-[esta en estacionamiento.h y caracteristica.h y su conexión es mostrarResumenSaturacion(est);]
+[Inserta aquí tu respuesta]
 
 **¿Qué cambió en el diseño para cumplir los requerimientos de su característica (registros, constantes, funciones)?** Los equipos 1 y 2 expliquen también qué líneas de `estacionamiento.h` cambiaron y por qué no tuvieron que tocar ningún módulo.
 
-[En estacionamiento.h se actualizó la información relacionada con la capacidad de los tipos de vehículo, permitiendo que el sistema manejara una mayor cantidad de cajones disponibles. También se agregó la función encargada de aumentar la capacidad y actualizar los datos del estacionamiento.]
+[Inserta aquí tu respuesta]
 
 **Pruebas de la característica.** El equipo 1 copia aquí la salida de sus dos pruebas con un catálogo inválido. Los demás equipos copian la salida de una corrida donde se vea su característica.
 
 ```
-[Tipo: SUV
-Codigo del lote: SUV-03
-AVISO: la zona SUV se lleno.
-Entrada realizada .
-
-    Selecciona una opcion: 3
---- MAPA DEL ESTACIONAMIENTO ---
-TIPO          1  2  3  4
-SUV           X  X  X  -
-SEDAN         .  .  .  -
-COMPACTO      .  .  .  .
-
-X: ocupado   .: libre   -: no existe
-
---- RESUMEN DE SATURACION ---
-TIPO        VECES LLENA
-SUV                   1
-SEDAN                 0
-COMPACTO              0
-Se recomienda ampliar: SUV]
+[Inserta aquí tu respuesta]
 ```
 
 ## 8. Corrida del escenario
@@ -110,193 +90,7 @@ Se recomienda ampliar: SUV]
 Copien aquí la salida completa de la terminal al ejecutar el escenario obligatorio (sección 2.4 de `PROYECTO.md`). Los equipos 1 y 2 copian la corrida del programa base, antes de su cambio.
 
 ```
-[PS C:\Users\Franc\OneDrive\Documentos\GitHub\ulsa_ime_1_dp_semestral_estacionamiento> g++ -Wall -Wextra -std=c++17 -Iinclude src/main.cpp -o estacionamiento
-PS C:\Users\Franc\OneDrive\Documentos\GitHub\ulsa_ime_1_dp_semestral_estacionamiento>  .\estacionamiento.exe
-
----Simulador de Acceso a Estacionamiento---
-
-1. Registrar entrada
-2. Registrar salida
-3. Mostrar mapa
-4. Salir
-
-Selecciona una opcion: 3
---- MAPA DEL ESTACIONAMIENTO ---
-TIPO          1  2  3  4
-SUV           .  .  .  -
-SEDAN         .  .  .  -
-COMPACTO      .  .  .  .
-
-X: ocupado   .: libre   -: no existe
-
-1. Registrar entrada
-2. Registrar salida
-3. Mostrar mapa
-4. Salir
-
-Selecciona una opcion:  1
-Tipo de vehiculo: camion
-Tipo de vehiculo no valido.
-Tipos validos:
-SUV
-SEDAN
-COMPACTO
-
-1. Registrar entrada
-2. Registrar salida
-3. Mostrar mapa
-4. Salir
-
-
-Selecciona una opcion: 1
-Tipo de vehiculo: suv
-Entrada registrada correctamente.
-
-Tipo: SUV
-Codigo del lote: SUV-01
-Entrada realizada .
-
-1. Registrar entrada
-2. Registrar salida
-3. Mostrar mapa
-4. Salir
-
-Selecciona una opcion: 1
-Tipo de vehiculo: suv
-Entrada registrada correctamente.
-
-Tipo: SUV
-Codigo del lote: SUV-02
-Entrada realizada .
-
-1. Registrar entrada
-2. Registrar salida
-3. Mostrar mapa
-4. Salir
-
-Selecciona una opcion: 1
-Tipo de vehiculo: suv
-Entrada registrada correctamente.
-
-Tipo: SUV
-Codigo del lote: SUV-03
-AVISO: la zona SUV se lleno.
-Entrada realizada .
-
-1. Registrar entrada
-2. Registrar salida
-3. Mostrar mapa
-4. Salir
-
-Selecciona una opcion: 1
-Tipo de vehiculo: sedan
-Entrada registrada correctamente.
-
-Tipo: SEDAN
-Codigo del lote: SEDAN-01
-Entrada realizada .
-
-1. Registrar entrada
-2. Registrar salida
-3. Mostrar mapa
-4. Salir
-
-Selecciona una opcion: 1
-Tipo de vehiculo: compacto
-Entrada registrada correctamente.
-
-Tipo: COMPACTO
-Codigo del lote: COMPACTO-01
-Entrada realizada .
-
-1. Registrar entrada
-2. Registrar salida
-3. Mostrar mapa
-4. Salir
-
-Selecciona una opcion: 3
---- MAPA DEL ESTACIONAMIENTO ---
-TIPO          1  2  3  4
-SUV           X  X  X  -
-SEDAN         X  .  .  -
-COMPACTO      X  .  .  .
-
-X: ocupado   .: libre   -: no existe
-
-1. Registrar entrada
-2. Registrar salida
-3. Mostrar mapa
-4. Salir
-
-Selecciona una opcion: 2
-Ingrese el codigo del lote: suv-01
-Salida registrada.
-Lote liberado: SUV-01
-
-1. Registrar entrada
-2. Registrar salida
-3. Mostrar mapa
-4. Salir
-
-
-Selecciona una opcion: 2
-Ingrese el codigo del lote: suv-01
-El lote ya esta libre.
-
-1. Registrar entrada
-2. Registrar salida
-3. Mostrar mapa
-4. Salir
-
-Selecciona una opcion: 2
-Ingrese el codigo del lote: suv-09
-Codigo de lote invalido o inexistente.
-
-1. Registrar entrada
-2. Registrar salida
-3. Mostrar mapa
-4. Salir
-
-Selecciona una opcion: 2
-Ingrese el codigo del lote: suv01
-Codigo de lote invalido o inexistente.
-
-1. Registrar entrada
-2. Registrar salida
-3. Mostrar mapa
-4. Salir
-
-Selecciona una opcion: 3
---- MAPA DEL ESTACIONAMIENTO ---
-TIPO          1  2  3  4
-SUV           .  X  X  -
-SEDAN         X  .  .  -
-COMPACTO      X  .  .  .
-
-X: ocupado   .: libre   -: no existe
-
-1. Registrar entrada
-2. Registrar salida
-3. Mostrar mapa
-4. Salir
-
-Selecciona una opcion: 34
-Numero no valido
-
-1. Registrar entrada
-2. Registrar salida
-3. Mostrar mapa
-4. Salir
-
-Selecciona una opcion: 4
-
---- RESUMEN DE SATURACION ---
-TIPO        VECES LLENA
-SUV                   1
-SEDAN                 0
-COMPACTO              0
-Se recomienda ampliar: SUV
-PS C:\Users\Franc\OneDrive\Documentos\GitHub\ulsa_ime_1_dp_semestral_estacionamiento>  ]
+[Inserta aquí tu respuesta]
 ```
 
 ## 9. Receta del menú
@@ -304,40 +98,7 @@ PS C:\Users\Franc\OneDrive\Documentos\GitHub\ulsa_ime_1_dp_semestral_estacionami
 Receta en pseudocódigo del programa principal: el menú y cómo se conecta con cada módulo y con la característica única.
 
 ```
-[INICIO
-- Crear la estructura Estacionamiento.
-- Inicializar el catálogo de tipos de vehículos.
-- Mostrar el título del programa.
-
-- Repetir mientras el usuario no elija salir:
-- Mostrar el menú.
-- Leer la opción seleccionada.
-
-*Si la opción es 1:
-- Registrar la entrada del vehículo.
-- Buscar un cajón disponible.
-- Marcar el cajón como ocupado.
-- Generar el código de lote.
-- Revisar la saturación de la zona.
- - Mostrar mensaje de entrada realizada.
-
-* Si la opción es 2:
-- Solicitar el código de lote.
-- Validar el código.
-- Buscar el cajón correspondiente.
-- Registrar la salida.
-- Liberar el cajón.
-
-*Si la opción es 3:
--Mostrar el mapa del estacionamiento.
-
-*Si la opción es 4:
-- Mostrar el resumen de saturación.
-- Finalizar el programa.
-- Si la opción no es válida:
-- Mostrar mensaje de error.
-FIN
-]
+[Inserta aquí tu respuesta]
 ```
 
 ## 10. Documentación individual
@@ -347,10 +108,10 @@ Enlace a la documentación de cada integrante.
 | Módulo | Documentación |
 | --- | --- |
 | 1 | [DOC_MODULO.26077](https://github.com/EnriqueTalamas/ulsa_ime_1_dp_semestral_estacionamiento/blob/main/docs/26077_MODULO%20.md)|
-| 2 | [DOC_MODULO.26084](https://github.com/EnriqueTalamas/ulsa_ime_1_dp_semestral_estacionamiento/blob/main/docs/26084_MODULO.md)|
+| 2 | [Inserta aquí tu respuesta] |
 | 3 | [Inserta aquí tu respuesta] |
-| 4 | [https://github.com/EnriqueTalamas/ulsa_ime_1_dp_semestral_estacionamiento/blob/main/docs/26079_MODULO%20copy.md] |
-| 5 | [Inserta aquí tu respuesta] |
+| 4 | [Inserta aquí tu respuesta] |
+| 5 | [https://github.com/EnriqueTalamas/ulsa_ime_1_dp_semestral_estacionamiento/blob/main/docs/26321_MODULO.md] |
 | 6 | [Inserta aquí tu respuesta] |
 
 <!-- En equipos de cinco, la fila 6 enlaza a docs/modulo_6/modulo.md. -->
@@ -363,7 +124,9 @@ Enlace a la documentación de cada integrante.
 
 **¿Quién presenta cada parte?**
 
-| Parte | Integrante |
-| --- | --- |
-| Tema académico | [Inserta aquí tu respuesta] |
-| Demostración | [Inserta aquí tu respuesta] |
+Diego: 1 y 2, portada y "La IA como herramienta de consulta"
+Ian: 3, "Beneficios para los estudiantes"
+Franco: 4, "Comprender temas de programación" con el ejemplo de for y while
+Matías: 5, "Entender errores del compilador"
+Talamás: 6, "Aprender con IA vs. depender de ella"
+Erick: 7 y 8, "Nuestra experiencia durante el semestre" y la conclusión
