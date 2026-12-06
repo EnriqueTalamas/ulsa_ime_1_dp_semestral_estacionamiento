@@ -74,3 +74,11 @@ const TipoVehiculo CATALOGO_INICIAL[NUM_TIPOS] = {
 
 // ---------- Funciones comunes (equipo) ----------
 // Escriban aqui las funciones que varios modulos comparten.
+
+//TipoVehiculo* buscarTipo(Estacionamiento &est, std::string nombre);
+
+//void mostrarTiposValidos(const Estacionamiento &est);
+
+//std::string codigolote(Estacionamiento &est, int fila, int columna);
+
+//Cajon* obtenerCajonPorCodigo(Estacionamiento& est, std::string codigo);

@@ -1,4 +1,9 @@
 #pragma once
+#include <iostream>
+#include <iomanip>
+
+#include "estacionamiento.h"
+
 
 // =====================================================
 // MODULO 5: MAPA DEL ESTACIONAMIENTO
@@ -14,10 +19,28 @@
 // Temas que demuestra: matriz, ciclos anidados.
 // =====================================================
 
-#include <iostream>
-#include <iomanip>
 
-#include "estacionamiento.h"
+// ---------- Antes de programar, responde en tu receta ----------
+//
+// 1. Tu modulo solo lee el Estacionamiento. ¿Que tipo de paso le
+//    corresponde: por valor, por referencia o por referencia constante?
+//    ¿Por que no conviene pasarlo por valor?
+// 2. ¿Que recorre el ciclo de afuera y que recorre el de adentro?
+// 3. El encabezado (1 2 3) llega hasta MAX_CAJONES. ¿Que pasa con tu
+//    mapa si el equipo 2 cambia esa constante?
+// 4. Para cada cajon, ¿como decides si imprimes X, . o -? ¿En que orden
+//    revisas las condiciones? Pista: un cajon cuya columna es mayor o
+//    igual que la capacidad de su tipo no existe.
+// 5. Si escribes la funcion en dos partes (encabezado y filas), ¿que
+//    hace cada una?
+//
+// Nota de C++: setw(n) reserva n espacios para el siguiente dato.
+// left y right siguen activos hasta que los cambies:
+//
+//     std::cout << std::left << std::setw(12) << "TIPO";
+//     std::cout << std::right << std::setw(3) << 1;
+//
+// ---------- Escribe aqui tus funciones ----------
 inline void imprimirEncabezadoMapa()
 {
     std::cout << "--- MAPA DEL ESTACIONAMIENTO ---" << std::endl;
@@ -61,24 +84,3 @@ inline void mostrarMapa(const Estacionamiento &est)
     std::cout << std::endl;
     std::cout << "X: ocupado   .: libre   -: no existe" << std::endl;
 }
-// ---------- Antes de programar, responde en tu receta ----------
-//
-// 1. Tu modulo solo lee el Estacionamiento. ¿Que tipo de paso le
-//    corresponde: por valor, por referencia o por referencia constante?
-//    ¿Por que no conviene pasarlo por valor?
-// 2. ¿Que recorre el ciclo de afuera y que recorre el de adentro?
-// 3. El encabezado (1 2 3) llega hasta MAX_CAJONES. ¿Que pasa con tu
-//    mapa si el equipo 2 cambia esa constante?
-// 4. Para cada cajon, ¿como decides si imprimes X, . o -? ¿En que orden
-//    revisas las condiciones? Pista: un cajon cuya columna es mayor o
-//    igual que la capacidad de su tipo no existe.
-// 5. Si escribes la funcion en dos partes (encabezado y filas), ¿que
-//    hace cada una?
-//
-// Nota de C++: setw(n) reserva n espacios para el siguiente dato.
-// left y right siguen activos hasta que los cambies:
-//
-//     std::cout << std::left << std::setw(12) << "TIPO";
-//     std::cout << std::right << std::setw(3) << 1;
-//
-// ---------- Escribe aqui tus funciones ----------
