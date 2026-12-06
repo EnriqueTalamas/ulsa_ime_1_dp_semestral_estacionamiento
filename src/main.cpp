@@ -152,8 +152,8 @@ int main()
         }
         
     }
+}
     (void)est; // Borren esta linea cuando usen est en el menu.
     return 0;
 }
- }
-  }
+ 
