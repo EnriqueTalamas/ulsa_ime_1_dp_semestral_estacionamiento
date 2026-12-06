@@ -1,5 +1,6 @@
 #pragma once
 
+
 // =====================================================
 // MODULO 6: CARACTERISTICA UNICA
 // Responsable: [nombre y matricula, o "Todo el equipo" en equipos de 5]
@@ -12,18 +13,18 @@
 // Estructura obligatoria: recibe al menos un dato por apuntador.
 // =====================================================
 
-#pragma once
+#include <iostream>
+#include <iomanip>
+
+#include "utilerias.h"
+#include "estacionamiento.h"
 
 // =====================================================
 // MODULO 6: INCREMENTAR LA CAPACIDAD
 // Responsable: Equipo 2
 // =====================================================
 
-#include <iostream>
-#include <iomanip>
 
-#include "utilerias.h"
-#include "estacionamiento.h"
 
 // Revisa si una zona se lleno despues de una entrada
 inline void revisarSaturacion(Estacionamiento& est, Cajon* cajon)
