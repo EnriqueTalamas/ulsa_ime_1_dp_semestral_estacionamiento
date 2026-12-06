@@ -344,10 +344,10 @@ Enlace a la documentación de cada integrante.
 | Módulo | Documentación |
 | --- | --- |
 | 1 | [DOC_MODULO.26077](https://github.com/EnriqueTalamas/ulsa_ime_1_dp_semestral_estacionamiento/blob/main/docs/26077_MODULO%20.md)|
-| 2 | [DOC_MODULO.26077] https://github.com/EnriqueTalamas/ulsa_ime_1_dp_semestral_estacionamiento/blob/main/docs/26084_MODULO.md|
+| 2 | [DOC_MODULO.26084](https://github.com/EnriqueTalamas/ulsa_ime_1_dp_semestral_estacionamiento/blob/main/docs/26084_MODULO.md)|
 | 3 | [Inserta aquí tu respuesta] |
-| 4 | [https://github.com/EnriqueTalamas/ulsa_ime_1_dp_semestral_estacionamiento/blob/main/docs/26079_MODULO%20copy.md] |
-| 5 | [https://github.com/EnriqueTalamas/ulsa_ime_1_dp_semestral_estacionamiento/blob/main/docs/26321_MODULO.md] |
+| 4 | [DOC_MODULO.26079](https://github.com/EnriqueTalamas/ulsa_ime_1_dp_semestral_estacionamiento/blob/main/docs/26079_MODULO%20copy.md) |
+| 5 | [DOC_MODULO.26321](https://github.com/EnriqueTalamas/ulsa_ime_1_dp_semestral_estacionamiento/blob/main/docs/26321_MODULO.md) |
 | 6 | [Inserta aquí tu respuesta] |
 
 <!-- En equipos de cinco, la fila 6 enlaza a docs/modulo_6/modulo.md. -->
