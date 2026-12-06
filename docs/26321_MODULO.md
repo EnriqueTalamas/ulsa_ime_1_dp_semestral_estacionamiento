@@ -32,7 +32,27 @@ Produce: no devuelve nada (void) y no modifica el estacionamiento. Imprime el t�
 Tu receta en pseudocódigo, escrita antes de programar.
 
 ```
-[Inserta aquí tu respuesta]
+[mostrarMapa(est):
+    imprimir "--- MAPA DEL ESTACIONAMIENTO ---"
+    imprimir "TIPO" con ancho 12 a la izquierda
+    para col de 1 a MAX_CAJONES:
+        imprimir col con ancho 3 a la derecha
+    salto de línea
+
+    para fila de 0 a NUM_TIPOS - 1:
+        imprimir nombre del tipo[fila] con ancho 12 a la izquierda
+        para col de 0 a MAX_CAJONES - 1:
+            si col >= capacidad del tipo[fila]:
+                simbolo = '-'
+            si no, si cajones[fila][col] está ocupado:
+                simbolo = 'X'
+            si no:
+                simbolo = '.'
+            imprimir simbolo con ancho 3 a la derecha
+        salto de línea
+
+    imprimir línea vacía
+    imprimir "X: ocupado   .: libre   -: no existe"]
 ```
 
 **¿Probaste tu receta a mano con los datos del escenario? ¿Qué corregiste?**
