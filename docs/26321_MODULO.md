@@ -57,18 +57,18 @@ Tu receta en pseudocódigo, escrita antes de programar.
 
 **¿Probaste tu receta a mano con los datos del escenario? ¿Qué corregiste?**
 
-[Inserta aquí tu respuesta]
+[Sí. Simulé que entraban dos SUV y un SEDAN, y después salía el primer SUV. Recorrí la matriz fila por fila en papel y obtuve SUV . X . -, SEDAN X . . - y COMPACTO . . . ., igual a lo que imprimió el programa. Corregí dos cosas. Al principio el ciclo de columnas solo llegaba hasta la capacidad de cada tipo, así que no aparecía el - en SUV y SEDAN, y lo cambié para recorrer siempre hasta MAX_CAJONES. También ajusté la condición a col >= capacidad, porque las columnas empiezan en 0.]
 
 ## 5. Reflexión del semestre
 
 **¿Qué aprendiste en este proyecto?**
 
-[Inserta aquí tu respuesta]
+[a como hacer la matriz y que quede bien con todos sus componentes, y que regisstre cada entrada y salida y la vaya actualizando]
 
 **De todo lo que aprendiste en el semestre, ¿qué crees que te va a servir más en tu carrera y por qué?**
 
-[Inserta aquí tu respuesta]
+[el saber poco a poco cada funcion del codigo, el por que es importante cada parte por mas minima que sea y que es normal que haya errores, lo importante es seguir hasta que pueda salir bien todo  ]
 
 **¿Qué cambiarías de tu forma de trabajar para el siguiente semestre?**
 
-[Inserta aquí tu respuesta]
+[prestaria mas atencion desde un inicio , por que despues se me comienza a dificultar mas las cosas que vayamos viendo]

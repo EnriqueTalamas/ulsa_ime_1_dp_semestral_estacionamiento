@@ -53,7 +53,7 @@ struct Cajon {
 struct Estacionamiento {
     TipoVehiculo tipos[NUM_TIPOS];          // Catalogo de tipos
     Cajon cajones[NUM_TIPOS][MAX_CAJONES];  // Fila: tipo. Columna: cajon - 1
-
+int vecesLlena[NUM_TIPOS] = {0};
     // PISTA: ¿hay datos que pertenecen a todo el estacionamiento y no a un
     //        solo cajon? Por ejemplo, un numero que avanza con cada ticket,
     //        o datos que se acumulan durante toda la ejecucion.

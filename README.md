@@ -99,7 +99,40 @@ Copien aquí la salida completa de la terminal al ejecutar el escenario obligato
 Receta en pseudocódigo del programa principal: el menú y cómo se conecta con cada módulo y con la característica única.
 
 ```
-[Inserta aquí tu respuesta]
+[INICIO
+- Crear la estructura Estacionamiento.
+- Inicializar el catálogo de tipos de vehículos.
+- Mostrar el título del programa.
+
+- Repetir mientras el usuario no elija salir:
+- Mostrar el menú.
+- Leer la opción seleccionada.
+
+*Si la opción es 1:
+- Registrar la entrada del vehículo.
+- Buscar un cajón disponible.
+- Marcar el cajón como ocupado.
+- Generar el código de lote.
+- Revisar la saturación de la zona.
+ - Mostrar mensaje de entrada realizada.
+
+* Si la opción es 2:
+- Solicitar el código de lote.
+- Validar el código.
+- Buscar el cajón correspondiente.
+- Registrar la salida.
+- Liberar el cajón.
+
+*Si la opción es 3:
+-Mostrar el mapa del estacionamiento.
+
+*Si la opción es 4:
+- Mostrar el resumen de saturación.
+- Finalizar el programa.
+- Si la opción no es válida:
+- Mostrar mensaje de error.
+FIN
+]
 ```
 
 ## 10. Documentación individual
