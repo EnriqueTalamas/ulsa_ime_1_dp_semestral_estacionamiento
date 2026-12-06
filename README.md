@@ -90,7 +90,193 @@ Escriban las funciones que usan varios módulos (por ejemplo, las del módulo 4)
 Copien aquí la salida completa de la terminal al ejecutar el escenario obligatorio (sección 2.4 de `PROYECTO.md`). Los equipos 1 y 2 copian la corrida del programa base, antes de su cambio.
 
 ```
-[Inserta aquí tu respuesta]
+[PS C:\Users\Franc\OneDrive\Documentos\GitHub\ulsa_ime_1_dp_semestral_estacionamiento> g++ -Wall -Wextra -std=c++17 -Iinclude src/main.cpp -o estacionamiento
+PS C:\Users\Franc\OneDrive\Documentos\GitHub\ulsa_ime_1_dp_semestral_estacionamiento>  .\estacionamiento.exe
+
+---Simulador de Acceso a Estacionamiento---
+
+1. Registrar entrada
+2. Registrar salida
+3. Mostrar mapa
+4. Salir
+
+Selecciona una opcion: 3
+--- MAPA DEL ESTACIONAMIENTO ---
+TIPO          1  2  3  4
+SUV           .  .  .  -
+SEDAN         .  .  .  -
+COMPACTO      .  .  .  .
+
+X: ocupado   .: libre   -: no existe
+
+1. Registrar entrada
+2. Registrar salida
+3. Mostrar mapa
+4. Salir
+
+Selecciona una opcion:  1
+Tipo de vehiculo: camion
+Tipo de vehiculo no valido.
+Tipos validos:
+SUV
+SEDAN
+COMPACTO
+
+1. Registrar entrada
+2. Registrar salida
+3. Mostrar mapa
+4. Salir
+
+
+Selecciona una opcion: 1
+Tipo de vehiculo: suv
+Entrada registrada correctamente.
+
+Tipo: SUV
+Codigo del lote: SUV-01
+Entrada realizada .
+
+1. Registrar entrada
+2. Registrar salida
+3. Mostrar mapa
+4. Salir
+
+Selecciona una opcion: 1
+Tipo de vehiculo: suv
+Entrada registrada correctamente.
+
+Tipo: SUV
+Codigo del lote: SUV-02
+Entrada realizada .
+
+1. Registrar entrada
+2. Registrar salida
+3. Mostrar mapa
+4. Salir
+
+Selecciona una opcion: 1
+Tipo de vehiculo: suv
+Entrada registrada correctamente.
+
+Tipo: SUV
+Codigo del lote: SUV-03
+AVISO: la zona SUV se lleno.
+Entrada realizada .
+
+1. Registrar entrada
+2. Registrar salida
+3. Mostrar mapa
+4. Salir
+
+Selecciona una opcion: 1
+Tipo de vehiculo: sedan
+Entrada registrada correctamente.
+
+Tipo: SEDAN
+Codigo del lote: SEDAN-01
+Entrada realizada .
+
+1. Registrar entrada
+2. Registrar salida
+3. Mostrar mapa
+4. Salir
+
+Selecciona una opcion: 1
+Tipo de vehiculo: compacto
+Entrada registrada correctamente.
+
+Tipo: COMPACTO
+Codigo del lote: COMPACTO-01
+Entrada realizada .
+
+1. Registrar entrada
+2. Registrar salida
+3. Mostrar mapa
+4. Salir
+
+Selecciona una opcion: 3
+--- MAPA DEL ESTACIONAMIENTO ---
+TIPO          1  2  3  4
+SUV           X  X  X  -
+SEDAN         X  .  .  -
+COMPACTO      X  .  .  .
+
+X: ocupado   .: libre   -: no existe
+
+1. Registrar entrada
+2. Registrar salida
+3. Mostrar mapa
+4. Salir
+
+Selecciona una opcion: 2
+Ingrese el codigo del lote: suv-01
+Salida registrada.
+Lote liberado: SUV-01
+
+1. Registrar entrada
+2. Registrar salida
+3. Mostrar mapa
+4. Salir
+
+
+Selecciona una opcion: 2
+Ingrese el codigo del lote: suv-01
+El lote ya esta libre.
+
+1. Registrar entrada
+2. Registrar salida
+3. Mostrar mapa
+4. Salir
+
+Selecciona una opcion: 2
+Ingrese el codigo del lote: suv-09
+Codigo de lote invalido o inexistente.
+
+1. Registrar entrada
+2. Registrar salida
+3. Mostrar mapa
+4. Salir
+
+Selecciona una opcion: 2
+Ingrese el codigo del lote: suv01
+Codigo de lote invalido o inexistente.
+
+1. Registrar entrada
+2. Registrar salida
+3. Mostrar mapa
+4. Salir
+
+Selecciona una opcion: 3
+--- MAPA DEL ESTACIONAMIENTO ---
+TIPO          1  2  3  4
+SUV           .  X  X  -
+SEDAN         X  .  .  -
+COMPACTO      X  .  .  .
+
+X: ocupado   .: libre   -: no existe
+
+1. Registrar entrada
+2. Registrar salida
+3. Mostrar mapa
+4. Salir
+
+Selecciona una opcion: 34
+Numero no valido
+
+1. Registrar entrada
+2. Registrar salida
+3. Mostrar mapa
+4. Salir
+
+Selecciona una opcion: 4
+
+--- RESUMEN DE SATURACION ---
+TIPO        VECES LLENA
+SUV                   1
+SEDAN                 0
+COMPACTO              0
+Se recomienda ampliar: SUV
+PS C:\Users\Franc\OneDrive\Documentos\GitHub\ulsa_ime_1_dp_semestral_estacionamiento>  ]
 ```
 
 ## 9. Receta del menú
@@ -110,7 +296,7 @@ Enlace a la documentación de cada integrante.
 | 1 | [DOC_MODULO.26077](https://github.com/EnriqueTalamas/ulsa_ime_1_dp_semestral_estacionamiento/blob/main/docs/26077_MODULO%20.md)|
 | 2 | [Inserta aquí tu respuesta] |
 | 3 | [Inserta aquí tu respuesta] |
-| 4 | [Inserta aquí tu respuesta] |
+| 4 | [C:\Users\Franc\OneDrive\Documentos\GitHub\ulsa_ime_1_dp_semestral_estacionamiento\include\codigos_lote.h] |
 | 5 | [Inserta aquí tu respuesta] |
 | 6 | [Inserta aquí tu respuesta] |
 
