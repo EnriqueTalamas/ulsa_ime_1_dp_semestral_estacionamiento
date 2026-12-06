@@ -104,9 +104,8 @@ Receta en pseudocódigo del programa principal: el menú y cómo se conecta con 
 - Mostrar el título del programa.
 
 - Repetir mientras el usuario no elija salir:
-
-    - Mostrar el menú.
-    - Leer la opción seleccionada.
+- Mostrar el menú.
+- Leer la opción seleccionada.
 
 *Si la opción es 1:
 - Registrar la entrada del vehículo.
