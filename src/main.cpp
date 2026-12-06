@@ -21,7 +21,7 @@
 #include "mapa.h"
 #include "caracteristica.h"
 
-    void mostrarMenu()
+void mostrarMenu()
 {
     std::cout << std::endl;
 
@@ -31,9 +31,8 @@
     std::cout << "4. Salir" << std::endl;
 
     std::cout << std::endl;
-    
 }
- int leerOpcion()
+int leerOpcion()
 {
     int opcion = leerEntero("Selecciona una opcion: ");
 
@@ -57,7 +56,7 @@ int main()
     {
 
         mostrarMenu();
-        
+
         int opcion = leerOpcion();
 
         switch (opcion)
@@ -69,6 +68,8 @@ int main()
 
                 if (cajon != nullptr)
                 {
+                    revisarSaturacion(est, cajon);
+
                     std::cout << "Entrada realizada ." << std::endl;
                 }
             }
@@ -80,7 +81,6 @@ int main()
             registrarSalida(est);
             break;
         }
-        
 
             // TODO: llenen el catalogo con la funcion del modulo 1.
 
@@ -141,18 +141,19 @@ int main()
             // Paso 11: ejecutar los pasos de la caracteristica unica del equipo.
             // Paso 12: teclear una opcion de menu inexistente (rechazo) y salir.
         case 3:
-        { mostrarMapa(est);
-          break;
+        {
+            mostrarMapa(est);
+            break;
         }
-          
+
         case 4:
         {
+         mostrarResumenSaturacion(est);
             return 0;
             break;
         }
-        
+        }
     }
-}
-    (void)est; // Borren esta linea cuando usen est en el menu.
+
     return 0;
 }
