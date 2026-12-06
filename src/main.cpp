@@ -148,6 +148,7 @@ int main()
 
         case 4:
         {
+         mostrarResumenSaturacion(est);
             return 0;
             break;
         }
