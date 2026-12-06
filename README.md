@@ -63,7 +63,19 @@ Estos registros permiten registrar vehículos, asignar cajones y controlar la oc
 
 Escriban las funciones que usan varios módulos (por ejemplo, las del módulo 4): cómo se llaman, qué reciben, qué devuelven y qué módulos las usan.
 
-[Inserta aquí tu respuesta]
+[## 6. Funciones compartidas
+
+| Función | Dónde está | Qué recibe | Qué devuelve | Qué módulos la usan |
+| --- | --- | --- | --- | --- |
+| `buscarTipo` | Módulo 1 (`catalogo.h`) | `Estacionamiento& est` y `string nombre` | `TipoVehiculo*` al tipo encontrado, o `nullptr` si no existe | Módulo 2 (validar el tipo) y módulo 4 (saber la fila de un código) |
+| `mostrarTiposValidos` | Módulo 1 (`catalogo.h`) | `const Estacionamiento& est` | Nada (`void`), imprime los tipos válidos | Módulo 2 (cuando el tipo no existe) |
+| `codigolote` | Módulo 4 (`codigos_lote.h`) | `Estacionamiento& est`, `int fila`, `int columna` | `string` con el código, por ejemplo `SUV-01`, o `""` si la columna no existe | Módulo 2 (mostrar el código al entrar) |
+| `obtenerCajonPorCodigo` | Módulo 4 (`codigos_lote.h`) | `Estacionamiento& est` y `string codigo` | `Cajon*` al cajón de ese código, o `nullptr` si es inválido | Módulo 3 (encontrar el cajón a liberar) |
+| `aMayusculas` | `utilerias.h` | `const string& texto` | `string` en mayúsculas | Módulos 1, 3 y 4 |
+| `leerCadena` | `utilerias.h` | `const string& mensaje` | `string` que escribió el usuario, sin espacios en los extremos | Módulo 3 (leer el código) |
+| `leerEntero` | `utilerias.h` | `const string& mensaje` | `int` que escribió el usuario | Menú en `main.cpp` |
+| `registrarEntrada` | Módulo 2 (`entrada.h`) | `Estacionamiento& est` | `Cajon*` al cajón ocupado, o `nullptr` si se rechaza | `main.cpp`, que se lo pasa a la característica única |
+| `registrarSalida` | Módulo 3 (`salida.h`) | `Estacionamiento& est` | `Cajon*` al cajón liberado, o `nullptr` si se rechaza | `main.cpp` (opción 2) |]
 
 ## 7. Característica única
 
