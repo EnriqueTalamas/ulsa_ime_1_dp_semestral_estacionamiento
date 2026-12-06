@@ -42,6 +42,12 @@ inline char simboloCajon(const Estacionamiento &est, int fila, int col)
     }
     return '.';
 }
+inline void imprimirFilasMapa(const Estacionamiento &est)
+{
+    for (int fila = 0; fila < NUM_TIPOS; fila++)
+    {
+        std::cout << std::left << std::setw(12) << est.tipos[fila].nombre;
+
 // ---------- Antes de programar, responde en tu receta ----------
 //
 // 1. Tu modulo solo lee el Estacionamiento. ¿Que tipo de paso le
