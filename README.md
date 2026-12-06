@@ -32,23 +32,24 @@ Escriban las opciones del menú en el orden en que aparecen en el programa.
 
 ## 4. Cómo compilar y ejecutar
 
-Desde la carpeta del proyecto:
+Desde la carpeta principal del proyecto, abrir una terminal y ejecutar el siguiente comando para compilar el programa:
 
-```
+```bash
 g++ -Wall -Wextra -std=c++17 -Iinclude src/main.cpp -o estacionamiento
 ```
 
-Para ejecutar en macOS:
+Para ejecutar el programa en macOS o Linux:
 
-```
+```bash
 ./estacionamiento
 ```
 
-Para ejecutar en Windows:
+Para ejecutar el programa en Windows:
 
-```
+```bash
 .\estacionamiento.exe
 ```
+
 
 ## 5. Tipos de datos abstractos (TDA)
 
@@ -117,7 +118,40 @@ Copien aquí la salida completa de la terminal al ejecutar el escenario obligato
 Receta en pseudocódigo del programa principal: el menú y cómo se conecta con cada módulo y con la característica única.
 
 ```
-[Inserta aquí tu respuesta]
+[INICIO
+- Crear la estructura Estacionamiento.
+- Inicializar el catálogo de tipos de vehículos.
+- Mostrar el título del programa.
+
+- Repetir mientras el usuario no elija salir:
+- Mostrar el menú.
+- Leer la opción seleccionada.
+
+*Si la opción es 1:
+- Registrar la entrada del vehículo.
+- Buscar un cajón disponible.
+- Marcar el cajón como ocupado.
+- Generar el código de lote.
+- Revisar la saturación de la zona.
+ - Mostrar mensaje de entrada realizada.
+
+* Si la opción es 2:
+- Solicitar el código de lote.
+- Validar el código.
+- Buscar el cajón correspondiente.
+- Registrar la salida.
+- Liberar el cajón.
+
+*Si la opción es 3:
+-Mostrar el mapa del estacionamiento.
+
+*Si la opción es 4:
+- Mostrar el resumen de saturación.
+- Finalizar el programa.
+- Si la opción no es válida:
+- Mostrar mensaje de error.
+FIN
+]
 ```
 
 ## 10. Documentación individual
@@ -127,7 +161,7 @@ Enlace a la documentación de cada integrante.
 | Módulo | Documentación |
 | --- | --- |
 | 1 | [DOC_MODULO.26077](https://github.com/EnriqueTalamas/ulsa_ime_1_dp_semestral_estacionamiento/blob/main/docs/26077_MODULO%20.md)|
-| 2 | [Inserta aquí tu respuesta] |
+| 2 | [DOC_MODULO.26084] |https://github.com/EnriqueTalamas/ulsa_ime_1_dp_semestral_estacionamiento/blob/main/docs/26084_MODULO.md|
 | 3 | [Inserta aquí tu respuesta] |
 | 4 | [Inserta aquí tu respuesta] |
 | 5 | [Inserta aquí tu respuesta] |
