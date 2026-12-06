@@ -1,8 +1,5 @@
 #pragma once
-#include <iostream>
-#include <iomanip>
 
-#include "estacionamiento.h"
 
 
 // =====================================================
@@ -19,7 +16,10 @@
 // Temas que demuestra: matriz, ciclos anidados.
 // =====================================================
 
+#include <iostream>
+#include <iomanip>
 
+#include "estacionamiento.h"
 // ---------- Antes de programar, responde en tu receta ----------
 //
 // 1. Tu modulo solo lee el Estacionamiento. ¿Que tipo de paso le
