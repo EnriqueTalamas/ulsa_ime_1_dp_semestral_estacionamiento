@@ -80,11 +80,7 @@ int main()
             registrarSalida(est);
             break;
         }
-        case 3:
-         {
-            mostrarMapa(est);
-            break;
-        }
+        
 
             // TODO: llenen el catalogo con la funcion del modulo 1.
 
@@ -145,7 +141,9 @@ int main()
             // Paso 11: ejecutar los pasos de la caracteristica unica del equipo.
             // Paso 12: teclear una opcion de menu inexistente (rechazo) y salir.
         case 3:
-        {
+        { mostrarMapa(est);
+          break;
+        }
           
         case 4:
         {
