@@ -54,7 +54,10 @@ Para ejecutar en Windows:
 
 Describan cada registro (`struct`) del proyecto: qué datos guarda, qué operaciones tiene y por qué. Incluyan los datos que agregaron a los registros del repositorio base y para qué los necesitaron.
 
-[Inserta aquí tu respuesta]
+[-TipoVehiculo: guarda el nombre y la capacidad de cada tipo de vehículo.
+-Cajon: guarda si un espacio está ocupado o libre.
+-Estacionamiento: guarda el catálogo de tipos de vehículos y todos los cajones del estacionamiento.
+Estos registros permiten registrar vehículos, asignar cajones y controlar la ocupación.]
 
 ## 6. Funciones compartidas
 
