@@ -29,7 +29,7 @@ inline void imprimirEncabezadoMapa()
     }
     std::cout << std::endl;
 }
-// '-' si la columna no existe para ese tipo, 'X' si esta ocupado, '.' si esta libre.
+// "-" si la columna no existe para ese tipo, "X" si esta ocupado, "." si esta libre.
 inline char simboloCajon(const Estacionamiento &est, int fila, int col)
 {
     if (col >= est.tipos[fila].capacidad)
@@ -47,7 +47,13 @@ inline void imprimirFilasMapa(const Estacionamiento &est)
     for (int fila = 0; fila < NUM_TIPOS; fila++)
     {
         std::cout << std::left << std::setw(12) << est.tipos[fila].nombre;
-
+ for (int col = 0; col < MAX_CAJONES; col++)
+        {
+            std::cout << std::right << std::setw(3) << simboloCajon(est, fila, col);
+        }
+        std::cout << std::endl;
+    }
+}
 // ---------- Antes de programar, responde en tu receta ----------
 //
 // 1. Tu modulo solo lee el Estacionamiento. ¿Que tipo de paso le
