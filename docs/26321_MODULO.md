@@ -67,8 +67,8 @@ Tu receta en pseudocódigo, escrita antes de programar.
 
 **De todo lo que aprendiste en el semestre, ¿qué crees que te va a servir más en tu carrera y por qué?**
 
-[Inserta aquí tu respuesta]
+[el saber poco a poco cada funcion del codigo, el por que es importante cada parte por mas minima que sea y que es normal que haya errores, lo importante es seguir hasta que pueda salir bien todo  ]
 
 **¿Qué cambiarías de tu forma de trabajar para el siguiente semestre?**
 
-[Inserta aquí tu respuesta]
+[prestaria mas atencion desde un inicio , por que despues se me comienza a dificultar mas las cosas que vayamos viendo]
