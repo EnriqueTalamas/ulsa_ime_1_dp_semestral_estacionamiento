@@ -80,6 +80,11 @@ int main()
             registrarSalida(est);
             break;
         }
+        case 3:
+         {
+            mostrarMapa(est);
+            break;
+        }
 
             // TODO: llenen el catalogo con la funcion del modulo 1.
 
