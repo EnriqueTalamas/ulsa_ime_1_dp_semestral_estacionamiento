@@ -117,7 +117,38 @@ Copien aquí la salida completa de la terminal al ejecutar el escenario obligato
 Receta en pseudocódigo del programa principal: el menú y cómo se conecta con cada módulo y con la característica única.
 
 ```
-[Inserta aquí tu respuesta]
+[
+ INICIO
+- Crear la estructura Estacionamiento.
+- Inicializar el catálogo de tipos de vehículos.
+- Mostrar el título del programa.
+- Repetir mientras el usuario no elija salir:
+
+* Opción 1: Registrar entrada
+- Registrar la entrada del vehículo.
+- Buscar un cajón disponible.
+- Marcar el cajón como ocupado.
+- Generar el código de lote.
+- Revisar la saturación de la zona.
+- Mostrar mensaje de entrada realizada.
+
+* Opción 2: Registrar salida
+- Solicitar el código de lote.
+- Validar el código.
+- Buscar el cajón correspondiente.
+- Registrar la salida.
+- Liberar el cajón.
+
+* Opción 3: Mostrar mapa
+- Mostrar el mapa del estacionamiento.
+
+* Opción 4: Salir
+- Mostrar el resumen de saturación.
+- Finalizar el programa.
+- Si la opción no es válida:
+- Mostrar mensaje de error.
+FIN
+]
 ```
 
 ## 10. Documentación individual
@@ -127,7 +158,7 @@ Enlace a la documentación de cada integrante.
 | Módulo | Documentación |
 | --- | --- |
 | 1 | [DOC_MODULO.26077](https://github.com/EnriqueTalamas/ulsa_ime_1_dp_semestral_estacionamiento/blob/main/docs/26077_MODULO%20.md)|
-| 2 | [Inserta aquí tu respuesta] |
+| 2 | [DOC_MODULO.26077] https://github.com/EnriqueTalamas/ulsa_ime_1_dp_semestral_estacionamiento/blob/main/docs/26084_MODULO.md|
 | 3 | [Inserta aquí tu respuesta] |
 | 4 | [Inserta aquí tu respuesta] |
 | 5 | [https://github.com/EnriqueTalamas/ulsa_ime_1_dp_semestral_estacionamiento/blob/main/docs/26321_MODULO.md] |
