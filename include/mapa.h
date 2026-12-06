@@ -2,7 +2,7 @@
 
 // =====================================================
 // MODULO 5: MAPA DEL ESTACIONAMIENTO
-// Responsable: [nombre y matricula]
+// Responsable: [ian silva 26321]
 //
 // Que hace:
 //   - Muestra la matriz de cajones: X para ocupado, . para libre y
@@ -18,7 +18,17 @@
 #include <iomanip>
 
 #include "estacionamiento.h"
+inline void imprimirEncabezadoMapa()
+{
+    std::cout << "--- MAPA DEL ESTACIONAMIENTO ---" << std::endl;
+    std::cout << std::left << std::setw(12) << "TIPO";
 
+    for (int col = 1; col <= MAX_CAJONES; col++)
+    {
+        std::cout << std::right << std::setw(3) << col;
+    }
+    std::cout << std::endl;
+}
 // ---------- Antes de programar, responde en tu receta ----------
 //
 // 1. Tu modulo solo lee el Estacionamiento. ¿Que tipo de paso le
