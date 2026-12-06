@@ -1,10 +1,6 @@
 #pragma once
 
-#include <iostream>
-#include <iomanip>
 
-#include "utilerias.h"
-#include "estacionamiento.h"
 // =====================================================
 // MODULO 6: CARACTERISTICA UNICA
 // Responsable: [nombre y matricula, o "Todo el equipo" en equipos de 5]
@@ -17,7 +13,11 @@
 // Estructura obligatoria: recibe al menos un dato por apuntador.
 // =====================================================
 
+#include <iostream>
+#include <iomanip>
 
+#include "utilerias.h"
+#include "estacionamiento.h"
 
 // =====================================================
 // MODULO 6: INCREMENTAR LA CAPACIDAD
