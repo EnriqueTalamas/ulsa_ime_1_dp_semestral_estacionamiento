@@ -54,6 +54,13 @@ inline void imprimirFilasMapa(const Estacionamiento &est)
         std::cout << std::endl;
     }
 }
+inline void mostrarMapa(const Estacionamiento &est)
+{
+    imprimirEncabezadoMapa();
+    imprimirFilasMapa(est);
+    std::cout << std::endl;
+    std::cout << "X: ocupado   .: libre   -: no existe" << std::endl;
+}
 // ---------- Antes de programar, responde en tu receta ----------
 //
 // 1. Tu modulo solo lee el Estacionamiento. ¿Que tipo de paso le
