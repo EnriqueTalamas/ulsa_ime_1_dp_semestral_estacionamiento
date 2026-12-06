@@ -69,20 +69,39 @@ Escriban las funciones que usan varios módulos (por ejemplo, las del módulo 4)
 
 **¿Qué hace su característica y cómo se usa en el programa?**
 
-[Inserta aquí tu respuesta]
+[La característica de aumento de espacio permite incrementar la capacidad del estacionamiento para un tipo de vehículo específico. Esto hace posible agregar más cajones disponibles cuando la capacidad actual resulta insuficiente, sin modificar la estructura general del programa.]
 
 **¿En qué archivos está su código y en qué punto de conexión de `main.cpp` se llama?**
 
-[Inserta aquí tu respuesta]
+[esta en estacionamiento.h y caracteristica.h y su conexión es mostrarResumenSaturacion(est);]
 
 **¿Qué cambió en el diseño para cumplir los requerimientos de su característica (registros, constantes, funciones)?** Los equipos 1 y 2 expliquen también qué líneas de `estacionamiento.h` cambiaron y por qué no tuvieron que tocar ningún módulo.
 
-[Inserta aquí tu respuesta]
+[En estacionamiento.h se actualizó la información relacionada con la capacidad de los tipos de vehículo, permitiendo que el sistema manejara una mayor cantidad de cajones disponibles. También se agregó la función encargada de aumentar la capacidad y actualizar los datos del estacionamiento.]
 
 **Pruebas de la característica.** El equipo 1 copia aquí la salida de sus dos pruebas con un catálogo inválido. Los demás equipos copian la salida de una corrida donde se vea su característica.
 
 ```
-[Inserta aquí tu respuesta]
+[Tipo: SUV
+Codigo del lote: SUV-03
+AVISO: la zona SUV se lleno.
+Entrada realizada .
+
+    Selecciona una opcion: 3
+--- MAPA DEL ESTACIONAMIENTO ---
+TIPO          1  2  3  4
+SUV           X  X  X  -
+SEDAN         .  .  .  -
+COMPACTO      .  .  .  .
+
+X: ocupado   .: libre   -: no existe
+
+--- RESUMEN DE SATURACION ---
+TIPO        VECES LLENA
+SUV                   1
+SEDAN                 0
+COMPACTO              0
+Se recomienda ampliar: SUV]
 ```
 
 ## 8. Corrida del escenario
@@ -325,7 +344,7 @@ Enlace a la documentación de cada integrante.
 | Módulo | Documentación |
 | --- | --- |
 | 1 | [DOC_MODULO.26077](https://github.com/EnriqueTalamas/ulsa_ime_1_dp_semestral_estacionamiento/blob/main/docs/26077_MODULO%20.md)|
-| 2 | [Inserta aquí tu respuesta] |
+| 2 | [DOC_MODULO.26077] https://github.com/EnriqueTalamas/ulsa_ime_1_dp_semestral_estacionamiento/blob/main/docs/26084_MODULO.md|
 | 3 | [Inserta aquí tu respuesta] |
 | 4 | [https://github.com/EnriqueTalamas/ulsa_ime_1_dp_semestral_estacionamiento/blob/main/docs/26079_MODULO%20copy.md] |
 | 5 | [https://github.com/EnriqueTalamas/ulsa_ime_1_dp_semestral_estacionamiento/blob/main/docs/26321_MODULO.md] |
