@@ -17,7 +17,7 @@
 | 3 | [26080] | [Diego Gonzalez] | [DiegoAGC24] | Registro de salida |
 | 4 | [26079] | [Franco  Galindo] | [IFrancogalindo08] | Códigos de lote |
 | 5 | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | Mapa del estacionamiento |
-| 6 | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | [Inserta aquí tu respuesta] | Característica única |
+| 6 | [26076] | [Erick Aguilar] | [Erick1867] | Característica única |
 
 > **Nota:** en los equipos de 5 integrantes, todos contribuyen al módulo 6. En esa fila escriban "Todo el equipo".
 
