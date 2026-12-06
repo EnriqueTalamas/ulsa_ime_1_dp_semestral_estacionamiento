@@ -1,0 +1,54 @@
+# Documentación del módulo
+
+<!--
+Esta es una plantilla. NO la modifiques.
+Cópiala a docs/<matrícula>/modulo.md (por ejemplo, docs/123456/modulo.md)
+y llena tu copia. En equipos de cinco, el módulo 6 usa docs/modulo_6/modulo.md.
+-->
+
+## 1. Autor
+
+**Nombre:** [Ian rodrigo silva cazarin]  
+**Matrícula:** [26321]  
+**Módulo:** [ mapa de estacionamiento]  
+**Archivo de código:** [mapa.h]
+
+## 2. Propósito
+
+¿Qué hace tu módulo y para qué le sirve a quien usa el programa?
+
+[mi modulo hace un mapa donde se ve los lugares ocupados y desocupados para cada tipo de vehiculo, y le sirve al que usa el programa para poder visualizar los lugares libres ]
+
+## 3. Entradas y salidas
+
+¿Qué recibe tu módulo (parámetros y datos del teclado) y qué produce (lo que imprime o devuelve)?
+
+[Recibe: el Estacionamiento por referencia constante (const Estacionamiento &est). De ahí lee la matriz cajones[NUM_TIPOS][MAX_CAJONES], el nombre de cada tipo y su capacidad (SUV 3, SEDAN 3, COMPACTO 4). No lee nada del teclado. Solo se llama cuando el usuario elige la opción 3 del menú.
+
+Produce: no devuelve nada (void) y no modifica el estacionamiento. Imprime el título, un encabezado con los números de cajón del 1 al 4 y una fila por tipo. Cada cajón sale como X si está ocupado, . si está libre y - si no existe en esa zona. Al final imprime la leyenda.]
+
+## 4. Receta
+
+Tu receta en pseudocódigo, escrita antes de programar.
+
+```
+[Inserta aquí tu respuesta]
+```
+
+**¿Probaste tu receta a mano con los datos del escenario? ¿Qué corregiste?**
+
+[Inserta aquí tu respuesta]
+
+## 5. Reflexión del semestre
+
+**¿Qué aprendiste en este proyecto?**
+
+[Inserta aquí tu respuesta]
+
+**De todo lo que aprendiste en el semestre, ¿qué crees que te va a servir más en tu carrera y por qué?**
+
+[Inserta aquí tu respuesta]
+
+**¿Qué cambiarías de tu forma de trabajar para el siguiente semestre?**
+
+[Inserta aquí tu respuesta]
