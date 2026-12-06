@@ -360,7 +360,7 @@ Enlace a la documentación de cada integrante.
 | 3 | [Inserta aquí tu respuesta] |
 | 4 | [DOC_MODULO.26079](https://github.com/EnriqueTalamas/ulsa_ime_1_dp_semestral_estacionamiento/blob/main/docs/26079_MODULO%20copy.md) |
 | 5 | [DOC_MODULO.26321](https://github.com/EnriqueTalamas/ulsa_ime_1_dp_semestral_estacionamiento/blob/main/docs/26321_MODULO.md) |
-| 6 | [Inserta aquí tu respuesta] |
+| 6 | [DOC_MODULO.26076] https://github.com/EnriqueTalamas/ulsa_ime_1_dp_semestral_estacionamiento/blob/main/docs/26076_MODULO.md|
 
 <!-- En equipos de cinco, la fila 6 enlaza a docs/modulo_6/modulo.md. -->
 
